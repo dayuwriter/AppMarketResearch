@@ -1,0 +1,4944 @@
+{
+  "meta": {
+    "cutoff": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "app_store_source": "Apple Marketing Tools RSS / iTunes RSS / iTunes Lookup API",
+    "xiaomi_source": "https://app.mi.com/topList"
+  },
+  "ios": {
+    "us": {
+      "free": {
+        "updated": "Tue, 15 Dec 2026 14:28:35 +0000",
+        "rows": [
+          {
+            "rank": 1,
+            "name": "frenzy - friends only",
+            "developer": "Fire Apps Ltd",
+            "genre": "Utilities",
+            "release_date": "2025-12-12",
+            "rating_count": 21437,
+            "avg_rating": 4.8,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741"
+          },
+          {
+            "rank": 2,
+            "name": "Muse from Meta",
+            "developer": "Meta Platforms, Inc.",
+            "genre": "Productivity",
+            "release_date": "2026-09-08",
+            "rating_count": 1036213,
+            "avg_rating": 4.84,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/muse-from-meta/id6760173601"
+          },
+          {
+            "rank": 3,
+            "name": "TikTok Pro - Events",
+            "developer": "TikTok Ltd.",
+            "genre": "Entertainment",
+            "release_date": "2026-06-03",
+            "rating_count": 160100,
+            "avg_rating": 4.84,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/tiktok-pro-events/id6741796873"
+          },
+          {
+            "rank": 4,
+            "name": "Trump Accounts: Official App",
+            "developer": "U.S. Department of the Treasury",
+            "genre": "Finance",
+            "release_date": "2026-05-27",
+            "rating_count": 59607,
+            "avg_rating": 4.88,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919"
+          },
+          {
+            "rank": 5,
+            "name": "ChatGPT",
+            "developer": "OpenAI OpCo, LLC",
+            "genre": "Productivity",
+            "release_date": "2023-05-18",
+            "rating_count": 13156565,
+            "avg_rating": 4.82,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/chatgpt/id6448311069"
+          },
+          {
+            "rank": 6,
+            "name": "BlinkDrama - HD Short Dramas",
+            "developer": "Atlas Ventures Culture & Technology Limited",
+            "genre": "Entertainment",
+            "release_date": "2026-05-29",
+            "rating_count": 35505,
+            "avg_rating": 4.8,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043"
+          },
+          {
+            "rank": 7,
+            "name": "Vinted: Pre-loved marketplace",
+            "developer": "Vinted Limited",
+            "genre": "Shopping",
+            "release_date": "2013-04-11",
+            "rating_count": 1037543,
+            "avg_rating": 4.9,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380"
+          },
+          {
+            "rank": 8,
+            "name": "Claude by Anthropic",
+            "developer": "Anthropic PBC",
+            "genre": "Productivity",
+            "release_date": "2024-05-01",
+            "rating_count": 379152,
+            "avg_rating": 4.75,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684"
+          },
+          {
+            "rank": 9,
+            "name": "KICK - Live Streaming",
+            "developer": "Kick Streaming",
+            "genre": "Photo & Video",
+            "release_date": "2023-03-26",
+            "rating_count": 153957,
+            "avg_rating": 4.68,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/kick-live-streaming/id6446202561"
+          },
+          {
+            "rank": 10,
+            "name": "PineDrama - Short Dramas",
+            "developer": "TikTok Ltd.",
+            "genre": "Entertainment",
+            "release_date": "2025-12-23",
+            "rating_count": 279054,
+            "avg_rating": 4.89,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922"
+          },
+          {
+            "rank": 11,
+            "name": "Shop: Track, Pay, Discover",
+            "developer": "Shopify Inc.",
+            "genre": "Shopping",
+            "release_date": "2017-11-16",
+            "rating_count": 7333999,
+            "avg_rating": 4.81,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/shop-track-pay-discover/id1223471316"
+          },
+          {
+            "rank": 12,
+            "name": "Google Gemini",
+            "developer": "Google",
+            "genre": "Productivity",
+            "release_date": "2024-11-13",
+            "rating_count": 2556195,
+            "avg_rating": 4.73,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/google-gemini/id6477489729"
+          },
+          {
+            "rank": 13,
+            "name": "CapCut: Video & Photo Editor",
+            "developer": "Bytedance Pte. Ltd",
+            "genre": "Photo & Video",
+            "release_date": "2020-04-14",
+            "rating_count": 1130127,
+            "avg_rating": 4.6,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883"
+          },
+          {
+            "rank": 14,
+            "name": "Google",
+            "developer": "Google",
+            "genre": "Utilities",
+            "release_date": "2019-02-12",
+            "rating_count": 5514946,
+            "avg_rating": 4.64,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/google/id284815942"
+          },
+          {
+            "rank": 15,
+            "name": "Claude Duet by Anthropic",
+            "developer": "Anthropic PBC",
+            "genre": "Productivity",
+            "release_date": "2026-10-26",
+            "rating_count": 559,
+            "avg_rating": 4.13,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000"
+          },
+          {
+            "rank": 16,
+            "name": "Whatnot: Shop, Sell, Connect",
+            "developer": "Whatnot Inc.",
+            "genre": "Shopping",
+            "release_date": "2019-12-06",
+            "rating_count": 1134534,
+            "avg_rating": 4.76,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261"
+          },
+          {
+            "rank": 17,
+            "name": "Telegram Messenger",
+            "developer": "Telegram FZ-LLC",
+            "genre": "Social Networking",
+            "release_date": "2013-08-14",
+            "rating_count": 295199,
+            "avg_rating": 4.01,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/telegram-messenger/id686449807"
+          },
+          {
+            "rank": 18,
+            "name": "TikTok - Videos, Shop & LIVE",
+            "developer": "TikTok Ltd.",
+            "genre": "Entertainment",
+            "release_date": "2014-04-02",
+            "rating_count": 18471142,
+            "avg_rating": 4.72,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320"
+          },
+          {
+            "rank": 19,
+            "name": "X",
+            "developer": "X Corp.",
+            "genre": "News",
+            "release_date": "2009-10-09",
+            "rating_count": 11270327,
+            "avg_rating": 4.58,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/x/id333903271"
+          },
+          {
+            "rank": 20,
+            "name": "Gmail - Email by Google",
+            "developer": "Google",
+            "genre": "Productivity",
+            "release_date": "2011-11-02",
+            "rating_count": 2459782,
+            "avg_rating": 4.71,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480"
+          },
+          {
+            "rank": 21,
+            "name": "WhatsApp",
+            "developer": "WhatsApp Inc.",
+            "genre": "Social Networking",
+            "release_date": "2009-05-04",
+            "rating_count": 19146587,
+            "avg_rating": 4.68,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/whatsapp/id310633997"
+          },
+          {
+            "rank": 22,
+            "name": "Threads",
+            "developer": "Instagram, Inc.",
+            "genre": "Social Networking",
+            "release_date": "2023-07-05",
+            "rating_count": 2434419,
+            "avg_rating": 4.64,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/threads/id6446901002"
+          },
+          {
+            "rank": 23,
+            "name": "Amazon Shopping",
+            "developer": "AMZN Mobile LLC",
+            "genre": "Shopping",
+            "release_date": "2008-12-03",
+            "rating_count": 8522756,
+            "avg_rating": 4.83,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/amazon-shopping/id297606951"
+          },
+          {
+            "rank": 24,
+            "name": "Google Chrome",
+            "developer": "Google",
+            "genre": "Utilities",
+            "release_date": "2012-06-28",
+            "rating_count": 4199158,
+            "avg_rating": 4.69,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/google-chrome/id535886823"
+          },
+          {
+            "rank": 25,
+            "name": "Netflix Game Controller",
+            "developer": "Netflix, Inc.",
+            "genre": "Entertainment",
+            "release_date": "2023-08-07",
+            "rating_count": 295362,
+            "avg_rating": 4.65,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581"
+          },
+          {
+            "rank": 26,
+            "name": "Kalshi: Trade Sports & Events",
+            "developer": "KalshiEX LLC",
+            "genre": "Finance",
+            "release_date": "2022-09-16",
+            "rating_count": 766994,
+            "avg_rating": 4.82,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/kalshi-trade-sports-events/id1632713844"
+          },
+          {
+            "rank": 27,
+            "name": "Walmart: Shopping & Savings",
+            "developer": "Walmart",
+            "genre": "Shopping",
+            "release_date": "2009-11-02",
+            "rating_count": 19569993,
+            "avg_rating": 4.82,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227"
+          },
+          {
+            "rank": 28,
+            "name": "Temu: Shop Like a Billionaire",
+            "developer": "Temu",
+            "genre": "Shopping",
+            "release_date": "2022-08-31",
+            "rating_count": 2290129,
+            "avg_rating": 4.65,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/temu-shop-like-a-billionaire/id1641486558"
+          },
+          {
+            "rank": 29,
+            "name": "Instagram",
+            "developer": "Instagram, Inc.",
+            "genre": "Photo & Video",
+            "release_date": "2010-10-06",
+            "rating_count": 29815872,
+            "avg_rating": 4.69,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/instagram/id389801252"
+          },
+          {
+            "rank": 30,
+            "name": "Google Maps",
+            "developer": "Google",
+            "genre": "Navigation",
+            "release_date": "2012-12-13",
+            "rating_count": 7503489,
+            "avg_rating": 4.67,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/google-maps/id585027354"
+          },
+          {
+            "rank": 31,
+            "name": "Depop - Buy & Sell Clothes",
+            "developer": "Depop Ltd",
+            "genre": "Shopping",
+            "release_date": "2012-08-01",
+            "rating_count": 1120361,
+            "avg_rating": 4.82,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/depop-buy-sell-clothes/id518684914"
+          },
+          {
+            "rank": 32,
+            "name": "Microsoft Authenticator",
+            "developer": "Microsoft Corporation",
+            "genre": "Productivity",
+            "release_date": "2015-05-30",
+            "rating_count": 1234558,
+            "avg_rating": 4.7,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/microsoft-authenticator/id983156458"
+          },
+          {
+            "rank": 33,
+            "name": "Tesla Robotaxi",
+            "developer": "Tesla, Inc.",
+            "genre": "Travel",
+            "release_date": "2025-09-03",
+            "rating_count": 21391,
+            "avg_rating": 4.96,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/tesla-robotaxi/id6744257048"
+          },
+          {
+            "rank": 34,
+            "name": "Health100",
+            "developer": "Health100 LLC",
+            "genre": "Medical",
+            "release_date": "2026-07-01",
+            "rating_count": 6879,
+            "avg_rating": 3.76,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/health100/id6760536822"
+          },
+          {
+            "rank": 35,
+            "name": "Capital One Mobile",
+            "developer": "Capital One",
+            "genre": "Finance",
+            "release_date": "2010-12-13",
+            "rating_count": 11455068,
+            "avg_rating": 4.84,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/capital-one-mobile/id407558537"
+          },
+          {
+            "rank": 36,
+            "name": "Reddit",
+            "developer": "REDDIT, INC.",
+            "genre": "News",
+            "release_date": "2016-04-07",
+            "rating_count": 3536557,
+            "avg_rating": 4.75,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/reddit/id1064216828"
+          },
+          {
+            "rank": 37,
+            "name": "Facebook",
+            "developer": "Meta Platforms, Inc.",
+            "genre": "Social Networking",
+            "release_date": "2019-02-05",
+            "rating_count": 29751685,
+            "avg_rating": 4.53,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/facebook/id284882215"
+          },
+          {
+            "rank": 38,
+            "name": "YouTube",
+            "developer": "Google",
+            "genre": "Photo & Video",
+            "release_date": "2012-09-11",
+            "rating_count": 50349537,
+            "avg_rating": 4.66,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/youtube/id544007664"
+          },
+          {
+            "rank": 39,
+            "name": "Latent: Focus Timelapse",
+            "developer": "Weaive, Inc.",
+            "genre": "Productivity",
+            "release_date": "2026-10-01",
+            "rating_count": 3135,
+            "avg_rating": 4.93,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/latent-focus-timelapse/id6788947658"
+          },
+          {
+            "rank": 40,
+            "name": "Spotify: Music and Podcasts",
+            "developer": "Spotify",
+            "genre": "Music",
+            "release_date": "2011-07-14",
+            "rating_count": 43694624,
+            "avg_rating": 4.77,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580"
+          },
+          {
+            "rank": 41,
+            "name": "Capital One Shopping: Save Now",
+            "developer": "Wikibuy, LLC",
+            "genre": "Shopping",
+            "release_date": "2016-09-04",
+            "rating_count": 1771725,
+            "avg_rating": 4.87,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/capital-one-shopping-save-now/id1089294040"
+          },
+          {
+            "rank": 42,
+            "name": "DoorDash: Food, Grocery, More",
+            "developer": "DoorDash, Inc.",
+            "genre": "Food & Drink",
+            "release_date": "2013-10-10",
+            "rating_count": 23879079,
+            "avg_rating": 4.77,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451"
+          },
+          {
+            "rank": 43,
+            "name": "FreeDrama: Watch Short Stories",
+            "developer": "Kuku Technologies Limited",
+            "genre": "Entertainment",
+            "release_date": "2026-06-14",
+            "rating_count": 54388,
+            "avg_rating": 4.75,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/freedrama-watch-short-stories/id6768240254"
+          },
+          {
+            "rank": 44,
+            "name": "PayPal - Pay, Send, Save",
+            "developer": "PayPal, Inc.",
+            "genre": "Finance",
+            "release_date": "2019-02-03",
+            "rating_count": 6299272,
+            "avg_rating": 4.78,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/paypal-pay-send-save/id283646709"
+          },
+          {
+            "rank": 45,
+            "name": "VibeShort: AI Short Dramas",
+            "developer": "AGILE QUADRANT MEDIA LIMITED",
+            "genre": "Entertainment",
+            "release_date": "2026-02-25",
+            "rating_count": 59713,
+            "avg_rating": 4.7,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/vibeshort-ai-short-dramas/id6758667154"
+          },
+          {
+            "rank": 46,
+            "name": "Amazon Prime Video",
+            "developer": "AMZN Mobile LLC",
+            "genre": "Entertainment",
+            "release_date": "2012-07-31",
+            "rating_count": 3103142,
+            "avg_rating": 4.76,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/amazon-prime-video/id545519333"
+          },
+          {
+            "rank": 47,
+            "name": "GoWish - Your Digital Wishlist",
+            "developer": "Onskeskyen ApS",
+            "genre": "Lifestyle",
+            "release_date": "2023-04-03",
+            "rating_count": 297148,
+            "avg_rating": 4.78,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923"
+          },
+          {
+            "rank": 48,
+            "name": "Grok",
+            "developer": "X Corp.",
+            "genre": "Productivity",
+            "release_date": "2025-01-08",
+            "rating_count": 1691884,
+            "avg_rating": 4.87,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/grok/id6670324846"
+          },
+          {
+            "rank": 49,
+            "name": "Koupon: Promo Codes & Deals",
+            "developer": "Koupon Inc.",
+            "genre": "Shopping",
+            "release_date": "2023-11-29",
+            "rating_count": 69850,
+            "avg_rating": 4.85,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/koupon-promo-codes-deals/id6472232952"
+          },
+          {
+            "rank": 50,
+            "name": "Pinterest",
+            "developer": "Pinterest, Inc.",
+            "genre": "Lifestyle",
+            "release_date": "2011-04-28",
+            "rating_count": 5855181,
+            "avg_rating": 4.78,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/pinterest/id429047995"
+          },
+          {
+            "rank": 51,
+            "name": "Target: Shop. Style. Save.",
+            "developer": "Target",
+            "genre": "Shopping",
+            "release_date": "2008-11-25",
+            "rating_count": 7086500,
+            "avg_rating": 4.9,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/target-shop-style-save/id297430070"
+          },
+          {
+            "rank": 52,
+            "name": "Uber - Rides, Eats, Hotels",
+            "developer": "Uber Technologies, Inc.",
+            "genre": "Travel",
+            "release_date": "2010-05-21",
+            "rating_count": 17489565,
+            "avg_rating": 4.89,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/uber-rides-eats-hotels/id368677368"
+          },
+          {
+            "rank": 53,
+            "name": "Freecash - Get Rewarded",
+            "developer": "Freecash - Get Paid Real Money",
+            "genre": "Entertainment",
+            "release_date": "2024-04-01",
+            "rating_count": 194604,
+            "avg_rating": 4.73,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/freecash-get-rewarded/id1673567402"
+          },
+          {
+            "rank": 54,
+            "name": "Rips by Triumph",
+            "developer": "Triumph Arcade",
+            "genre": "Shopping",
+            "release_date": "2025-10-22",
+            "rating_count": 302722,
+            "avg_rating": 4.7,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/rips-by-triumph/id6751921248"
+          },
+          {
+            "rank": 55,
+            "name": "Discord - Talk, Play, Hang Out",
+            "developer": "Discord Inc.",
+            "genre": "Social Networking",
+            "release_date": "2015-05-21",
+            "rating_count": 3615848,
+            "avg_rating": 4.7,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/discord-talk-play-hang-out/id985746746"
+          },
+          {
+            "rank": 56,
+            "name": "DealSeek: Coupons & Discounts",
+            "developer": "DealSeek LLC",
+            "genre": "Shopping",
+            "release_date": "2025-06-19",
+            "rating_count": 138361,
+            "avg_rating": 4.87,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/dealseek-coupons-discounts/id6745274862"
+          },
+          {
+            "rank": 57,
+            "name": "Indeed Job Search",
+            "developer": "Indeed Inc.",
+            "genre": "Business",
+            "release_date": "2009-06-08",
+            "rating_count": 4147722,
+            "avg_rating": 4.79,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/indeed-job-search/id309735670"
+          },
+          {
+            "rank": 58,
+            "name": "OnePay – Mobile Banking",
+            "developer": "One Finance, Inc.",
+            "genre": "Finance",
+            "release_date": "2020-03-25",
+            "rating_count": 531181,
+            "avg_rating": 4.86,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/onepay-mobile-banking/id1494523953"
+          },
+          {
+            "rank": 59,
+            "name": "Life360: Family Safety & GPS",
+            "developer": "Life360",
+            "genre": "Social Networking",
+            "release_date": "2010-08-10",
+            "rating_count": 3187395,
+            "avg_rating": 4.79,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/life360-family-safety-gps/id384830320"
+          },
+          {
+            "rank": 60,
+            "name": "Venmo",
+            "developer": "Venmo",
+            "genre": "Finance",
+            "release_date": "2010-04-03",
+            "rating_count": 15476108,
+            "avg_rating": 4.85,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/venmo/id351727428"
+          },
+          {
+            "rank": 61,
+            "name": "Snapchat",
+            "developer": "Snap, Inc.",
+            "genre": "Photo & Video",
+            "release_date": "2011-07-13",
+            "rating_count": 6171105,
+            "avg_rating": 4.51,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/snapchat/id447188370"
+          },
+          {
+            "rank": 62,
+            "name": "FlickReels - AI Story & Drama",
+            "developer": "FARSUN PTE. LTD.",
+            "genre": "Entertainment",
+            "release_date": "2024-07-17",
+            "rating_count": 117434,
+            "avg_rating": 4.76,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/flickreels-ai-story-drama/id6514312894"
+          },
+          {
+            "rank": 63,
+            "name": "Sharespot: Social Journal",
+            "developer": "Romeo Hazel",
+            "genre": "Social Networking",
+            "release_date": "2026-05-17",
+            "rating_count": 2353,
+            "avg_rating": 4.81,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/sharespot-social-journal/id6760799374"
+          },
+          {
+            "rank": 64,
+            "name": "Disney+",
+            "developer": "Disney",
+            "genre": "Entertainment",
+            "release_date": "2019-11-11",
+            "rating_count": 1980829,
+            "avg_rating": 4.59,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/disney/id1446075923"
+          },
+          {
+            "rank": 65,
+            "name": "VIZIO Remote (Official)",
+            "developer": "VIZIO",
+            "genre": "Entertainment",
+            "release_date": "2016-03-21",
+            "rating_count": 76263,
+            "avg_rating": 4.57,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/vizio-remote-official/id1054033219"
+          },
+          {
+            "rank": 66,
+            "name": "Google Drive",
+            "developer": "Google",
+            "genre": "Productivity",
+            "release_date": "2012-06-28",
+            "rating_count": 7992679,
+            "avg_rating": 4.78,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/google-drive/id507874739"
+          },
+          {
+            "rank": 67,
+            "name": "Klarna: Smarter everyday money",
+            "developer": "Klarna Bank AB",
+            "genre": "Finance",
+            "release_date": "2016-06-22",
+            "rating_count": 2608462,
+            "avg_rating": 4.86,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/klarna-smarter-everyday-money/id1115120118"
+          },
+          {
+            "rank": 68,
+            "name": "Best Buy: Tech Deals & Savings",
+            "developer": "Best Buy Co., Inc.",
+            "genre": "Shopping",
+            "release_date": "2009-05-16",
+            "rating_count": 1893234,
+            "avg_rating": 4.87,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/best-buy-tech-deals-savings/id314855255"
+          },
+          {
+            "rank": 69,
+            "name": "DICK’S Sporting Goods",
+            "developer": "Dick's Sporting Goods",
+            "genre": "Shopping",
+            "release_date": "2012-09-13",
+            "rating_count": 621970,
+            "avg_rating": 4.85,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/dicks-sporting-goods/id556653197"
+          },
+          {
+            "rank": 70,
+            "name": "Edits: Video Editor",
+            "developer": "Instagram, Inc.",
+            "genre": "Photo & Video",
+            "release_date": "2025-04-22",
+            "rating_count": 114146,
+            "avg_rating": 4.79,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/edits-video-editor/id6738967378"
+          },
+          {
+            "rank": 71,
+            "name": "Cash App",
+            "developer": "Block, Inc.",
+            "genre": "Finance",
+            "release_date": "2013-10-16",
+            "rating_count": 8867536,
+            "avg_rating": 4.79,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/cash-app/id711923939"
+          },
+          {
+            "rank": 72,
+            "name": "Drawnames | Secret Santa app",
+            "developer": "Meetrix Online",
+            "genre": "Lifestyle",
+            "release_date": "2021-10-04",
+            "rating_count": 267555,
+            "avg_rating": 4.88,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/drawnames-secret-santa-app/id932002377"
+          },
+          {
+            "rank": 73,
+            "name": "Roku Remote (Official)",
+            "developer": "ROKU INC",
+            "genre": "Entertainment",
+            "release_date": "2011-12-15",
+            "rating_count": 6595373,
+            "avg_rating": 4.72,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/roku-remote-official/id482066631"
+          },
+          {
+            "rank": 74,
+            "name": "Google Docs",
+            "developer": "Google",
+            "genre": "Productivity",
+            "release_date": "2014-04-30",
+            "rating_count": 3347074,
+            "avg_rating": 4.79,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/google-docs/id842842640"
+          },
+          {
+            "rank": 75,
+            "name": "Netflix",
+            "developer": "Netflix, Inc.",
+            "genre": "Entertainment",
+            "release_date": "2010-04-01",
+            "rating_count": 7783785,
+            "avg_rating": 4.75,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/netflix/id363590051"
+          },
+          {
+            "rank": 76,
+            "name": "eBay online shopping & selling",
+            "developer": "eBay Inc.",
+            "genre": "Shopping",
+            "release_date": "2019-01-31",
+            "rating_count": 4969534,
+            "avg_rating": 4.82,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/ebay-online-shopping-selling/id282614216"
+          },
+          {
+            "rank": 77,
+            "name": "Canva: AI Video & Photo Editor",
+            "developer": "Canva",
+            "genre": "Photo & Video",
+            "release_date": "2014-10-15",
+            "rating_count": 3662476,
+            "avg_rating": 4.87,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/canva-ai-video-photo-editor/id897446215"
+          },
+          {
+            "rank": 78,
+            "name": "T-Life",
+            "developer": "T-Mobile",
+            "genre": "Lifestyle",
+            "release_date": "2016-06-06",
+            "rating_count": 1270973,
+            "avg_rating": 4.79,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/t-life/id1111876388"
+          },
+          {
+            "rank": 79,
+            "name": "status - sims but social media",
+            "developer": "WishRoll Inc.",
+            "genre": "Entertainment",
+            "release_date": "2024-10-21",
+            "rating_count": 211510,
+            "avg_rating": 4.61,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+          },
+          {
+            "rank": 80,
+            "name": "McDonald's",
+            "developer": "McDonald's USA",
+            "genre": "Food & Drink",
+            "release_date": "2014-10-25",
+            "rating_count": 7886005,
+            "avg_rating": 4.84,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/mcdonalds/id922103212"
+          },
+          {
+            "rank": 81,
+            "name": "Waymo",
+            "developer": "Waymo LLC",
+            "genre": "Travel",
+            "release_date": "2019-12-05",
+            "rating_count": 293097,
+            "avg_rating": 4.97,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/waymo/id1343524838"
+          },
+          {
+            "rank": 82,
+            "name": "Meta AI",
+            "developer": "Meta Platforms, Inc.",
+            "genre": "Productivity",
+            "release_date": "2021-09-09",
+            "rating_count": 322299,
+            "avg_rating": 4.69,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/meta-ai/id1558240027"
+          },
+          {
+            "rank": 83,
+            "name": "Cleanup: Phone Storage Cleaner",
+            "developer": "CODEWAY TECHNOLOGIES - FZCO",
+            "genre": "Utilities",
+            "release_date": "2020-12-05",
+            "rating_count": 788631,
+            "avg_rating": 4.65,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943"
+          },
+          {
+            "rank": 84,
+            "name": "Microsoft Teams",
+            "developer": "Microsoft Corporation",
+            "genre": "Business",
+            "release_date": "2016-11-02",
+            "rating_count": 3390175,
+            "avg_rating": 4.8,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/microsoft-teams/id1113153706"
+          },
+          {
+            "rank": 85,
+            "name": "Alibaba.com B2B Trade App",
+            "developer": "ALIBABA.COM GLOBAL SUPPLIER SERVICES PTE. LTD.",
+            "genre": "Shopping",
+            "release_date": "2012-02-24",
+            "rating_count": 126537,
+            "avg_rating": 4.72,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/alibaba-com-b2b-trade-app/id503451073"
+          },
+          {
+            "rank": 86,
+            "name": "VPN - Super Unlimited Proxy",
+            "developer": "Mobile Jump Pte Ltd",
+            "genre": "Productivity",
+            "release_date": "2018-05-15",
+            "rating_count": 2155597,
+            "avg_rating": 4.63,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/vpn-super-unlimited-proxy/id1370293473"
+          },
+          {
+            "rank": 87,
+            "name": "AliExpress - Shopping App",
+            "developer": "Alibaba",
+            "genre": "Shopping",
+            "release_date": "2011-05-27",
+            "rating_count": 709687,
+            "avg_rating": 4.7,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/aliexpress-shopping-app/id436672029"
+          },
+          {
+            "rank": 88,
+            "name": "Etsy: Shop from Real People",
+            "developer": "Etsy, Inc.",
+            "genre": "Shopping",
+            "release_date": "2011-11-16",
+            "rating_count": 7473706,
+            "avg_rating": 4.92,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/etsy-shop-from-real-people/id477128284"
+          },
+          {
+            "rank": 89,
+            "name": "DoorDash - Dasher",
+            "developer": "DoorDash, Inc.",
+            "genre": "Business",
+            "release_date": "2019-03-13",
+            "rating_count": 2466641,
+            "avg_rating": 4.68,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/doordash-dasher/id1451754591"
+          },
+          {
+            "rank": 90,
+            "name": "Google Authenticator",
+            "developer": "Google",
+            "genre": "Utilities",
+            "release_date": "2010-09-20",
+            "rating_count": 1246625,
+            "avg_rating": 4.85,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/google-authenticator/id388497605"
+          },
+          {
+            "rank": 91,
+            "name": "Untraced: Find the Suspect",
+            "developer": "XUAN TUNG NGO",
+            "genre": "Entertainment",
+            "release_date": "2026-10-22",
+            "rating_count": 5801,
+            "avg_rating": 4.66,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484"
+          },
+          {
+            "rank": 92,
+            "name": "BitePal: Food Calorie Tracker",
+            "developer": "Reface Lithuania UAB",
+            "genre": "Health & Fitness",
+            "release_date": "2024-06-10",
+            "rating_count": 62116,
+            "avg_rating": 4.67,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917"
+          },
+          {
+            "rank": 93,
+            "name": "Airbnb",
+            "developer": "Airbnb, Inc.",
+            "genre": "Travel",
+            "release_date": "2010-11-10",
+            "rating_count": 703657,
+            "avg_rating": 4.75,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/airbnb/id401626263"
+          },
+          {
+            "rank": 94,
+            "name": "Costco",
+            "developer": "Costco Wholesale Corporation",
+            "genre": "Shopping",
+            "release_date": "2012-07-06",
+            "rating_count": 1349757,
+            "avg_rating": 4.86,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/costco/id535509415"
+          },
+          {
+            "rank": 95,
+            "name": "MyChart",
+            "developer": "Epic",
+            "genre": "Medical",
+            "release_date": "2010-09-14",
+            "rating_count": 755588,
+            "avg_rating": 4.59,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/mychart/id382952264"
+          },
+          {
+            "rank": 96,
+            "name": "Duolingo: Learn Languages",
+            "developer": "Duolingo",
+            "genre": "Education",
+            "release_date": "2012-11-13",
+            "rating_count": 5693472,
+            "avg_rating": 4.72,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128"
+          },
+          {
+            "rank": 97,
+            "name": "Partiful: Party Invite Maker",
+            "developer": "Partiful",
+            "genre": "Lifestyle",
+            "release_date": "2023-08-21",
+            "rating_count": 308125,
+            "avg_rating": 4.95,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/partiful-party-invite-maker/id1662982304"
+          },
+          {
+            "rank": 98,
+            "name": "GovAuctions.com - Shop Surplus",
+            "developer": "Auctions",
+            "genre": "Shopping",
+            "release_date": "2025-09-26",
+            "rating_count": 41948,
+            "avg_rating": 4.81,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/govauctions-com-shop-surplus/id6752552771"
+          },
+          {
+            "rank": 99,
+            "name": "Taco Bell Fast Food & Delivery",
+            "developer": "Taco Bell",
+            "genre": "Food & Drink",
+            "release_date": "2012-01-26",
+            "rating_count": 1259662,
+            "avg_rating": 4.68,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/taco-bell-fast-food-delivery/id497387361"
+          },
+          {
+            "rank": 100,
+            "name": "Whee - TikTok Chat",
+            "developer": "TikTok Ltd.",
+            "genre": "Social Networking",
+            "release_date": "2026-10-23",
+            "rating_count": 504,
+            "avg_rating": 4.7,
+            "price": 0.0,
+            "url": "https://apps.apple.com/us/app/whee-tiktok-chat/id6484505984"
+          }
+        ]
+      },
+      "grossing": {
+        "updated": {
+          "label": "2026-12-15T06:39:55-07:00"
+        },
+        "rows": [
+          {
+            "rank": 1,
+            "name": "ChatGPT",
+            "developer": "OpenAI OpCo, LLC",
+            "genre": "Productivity",
+            "url": "https://apps.apple.com/us/app/chatgpt/id6448311069?uo=2"
+          },
+          {
+            "rank": 2,
+            "name": "TikTok - Videos, Shop & LIVE",
+            "developer": "TikTok Ltd.",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320?uo=2"
+          },
+          {
+            "rank": 3,
+            "name": "YouTube",
+            "developer": "Google",
+            "genre": "Photo & Video",
+            "url": "https://apps.apple.com/us/app/youtube/id544007664?uo=2"
+          },
+          {
+            "rank": 4,
+            "name": "Paramount+",
+            "developer": "CBS Interactive",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/paramount/id530168168?uo=2"
+          },
+          {
+            "rank": 5,
+            "name": "Snapchat",
+            "developer": "Snap, Inc.",
+            "genre": "Photo & Video",
+            "url": "https://apps.apple.com/us/app/snapchat/id447188370?uo=2"
+          },
+          {
+            "rank": 6,
+            "name": "Peacock TV: Stream TV & Movies",
+            "developer": "Peacock TV LLC",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/peacock-tv-stream-tv-movies/id1508186374?uo=2"
+          },
+          {
+            "rank": 7,
+            "name": "Claude by Anthropic",
+            "developer": "Anthropic PBC",
+            "genre": "Productivity",
+            "url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684?uo=2"
+          },
+          {
+            "rank": 8,
+            "name": "Instagram",
+            "developer": "Instagram, Inc.",
+            "genre": "Photo & Video",
+            "url": "https://apps.apple.com/us/app/instagram/id389801252?uo=2"
+          },
+          {
+            "rank": 9,
+            "name": "Roblox",
+            "developer": "Roblox Corporation",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/roblox/id431946152?uo=2"
+          },
+          {
+            "rank": 10,
+            "name": "Gossip Harbor®: Merge & Story",
+            "developer": "Microfun Limited",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294?uo=2"
+          },
+          {
+            "rank": 11,
+            "name": "Royal Match",
+            "developer": "Dream Games",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/royal-match/id1482155847?uo=2"
+          },
+          {
+            "rank": 12,
+            "name": "Crunchyroll",
+            "developer": "Crunchyroll, LLC",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/crunchyroll/id329913454?uo=2"
+          },
+          {
+            "rank": 13,
+            "name": "LinkedIn: Community & Network",
+            "developer": "LinkedIn Corporation",
+            "genre": "Business",
+            "url": "https://apps.apple.com/us/app/linkedin-community-network/id288429040?uo=2"
+          },
+          {
+            "rank": 14,
+            "name": "YouTube Music",
+            "developer": "Google",
+            "genre": "Music",
+            "url": "https://apps.apple.com/us/app/youtube-music/id1017492454?uo=2"
+          },
+          {
+            "rank": 15,
+            "name": "Gmail - Email by Google",
+            "developer": "Google",
+            "genre": "Productivity",
+            "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480?uo=2"
+          },
+          {
+            "rank": 16,
+            "name": "Pandora: Music & Podcasts",
+            "developer": "Pandora Media, LLC",
+            "genre": "Music",
+            "url": "https://apps.apple.com/us/app/pandora-music-podcasts/id284035177?uo=2"
+          },
+          {
+            "rank": 17,
+            "name": "MONOPOLY GO!",
+            "developer": "Scopely, Inc.",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/monopoly-go/id1621328561?uo=2"
+          },
+          {
+            "rank": 18,
+            "name": "CapCut: Video & Photo Editor",
+            "developer": "Bytedance Pte. Ltd",
+            "genre": "Photo & Video",
+            "url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883?uo=2"
+          },
+          {
+            "rank": 19,
+            "name": "HBO Max: Stream Movies & TV",
+            "developer": "WarnerMedia Global Digital Services, LLC",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/hbo-max-stream-movies-tv/id1666653815?uo=2"
+          },
+          {
+            "rank": 20,
+            "name": "Facebook",
+            "developer": "Meta Platforms, Inc.",
+            "genre": "Social Networking",
+            "url": "https://apps.apple.com/us/app/facebook/id284882215?uo=2"
+          },
+          {
+            "rank": 21,
+            "name": "Disney+",
+            "developer": "Disney",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/disney/id1446075923?uo=2"
+          },
+          {
+            "rank": 22,
+            "name": "Life360: Family Safety & GPS",
+            "developer": "Life360",
+            "genre": "Social Networking",
+            "url": "https://apps.apple.com/us/app/life360-family-safety-gps/id384830320?uo=2"
+          },
+          {
+            "rank": 23,
+            "name": "Candy Crush Saga",
+            "developer": "King",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/candy-crush-saga/id553834731?uo=2"
+          },
+          {
+            "rank": 24,
+            "name": "Duolingo: Learn Languages",
+            "developer": "Duolingo",
+            "genre": "Education",
+            "url": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128?uo=2"
+          },
+          {
+            "rank": 25,
+            "name": "Tinder Dating App: Date & Chat",
+            "developer": "Tinder LLC",
+            "genre": "Lifestyle",
+            "url": "https://apps.apple.com/us/app/tinder-dating-app-date-chat/id547702041?uo=2"
+          },
+          {
+            "rank": 26,
+            "name": "Grok",
+            "developer": "X Corp.",
+            "genre": "Productivity",
+            "url": "https://apps.apple.com/us/app/grok/id6670324846?uo=2"
+          },
+          {
+            "rank": 27,
+            "name": "Google Photos: Backup & Edit",
+            "developer": "Google",
+            "genre": "Photo & Video",
+            "url": "https://apps.apple.com/us/app/google-photos-backup-edit/id962194608?uo=2"
+          },
+          {
+            "rank": 28,
+            "name": "Royal Kingdom",
+            "developer": "Dream Games",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/royal-kingdom/id1606549505?uo=2"
+          },
+          {
+            "rank": 29,
+            "name": "NFL",
+            "developer": "NFL Enterprises LLC",
+            "genre": "Sports",
+            "url": "https://apps.apple.com/us/app/nfl/id389781154?uo=2"
+          },
+          {
+            "rank": 30,
+            "name": "Audible: Audiobooks & Podcasts",
+            "developer": "Audible, Inc.",
+            "genre": "Books",
+            "url": "https://apps.apple.com/us/app/audible-audiobooks-podcasts/id379693831?uo=2"
+          },
+          {
+            "rank": 31,
+            "name": "Amazon Prime Video",
+            "developer": "AMZN Mobile LLC",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/amazon-prime-video/id545519333?uo=2"
+          },
+          {
+            "rank": 32,
+            "name": "Whiteout Survival",
+            "developer": "Century Games Pte. Ltd.",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/whiteout-survival/id6443575749?uo=2"
+          },
+          {
+            "rank": 33,
+            "name": "Grindr - Gay Dating & Chat",
+            "developer": "Grindr LLC",
+            "genre": "Social Networking",
+            "url": "https://apps.apple.com/us/app/grindr-gay-dating-chat/id319881193?uo=2"
+          },
+          {
+            "rank": 34,
+            "name": "Kingshot",
+            "developer": "Century Games Pte. Ltd.",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/kingshot/id6739554056?uo=2"
+          },
+          {
+            "rank": 35,
+            "name": "Hulu: Stream TV shows & movies",
+            "developer": "Hulu, LLC",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/hulu-stream-tv-shows-movies/id376510438?uo=2"
+          },
+          {
+            "rank": 36,
+            "name": "Dropbox: Cloud Storage Backup",
+            "developer": "Dropbox, Inc.",
+            "genre": "Productivity",
+            "url": "https://apps.apple.com/us/app/dropbox-cloud-storage-backup/id327630330?uo=2"
+          },
+          {
+            "rank": 37,
+            "name": "Telegram Messenger",
+            "developer": "Telegram FZ-LLC",
+            "genre": "Social Networking",
+            "url": "https://apps.apple.com/us/app/telegram-messenger/id686449807?uo=2"
+          },
+          {
+            "rank": 38,
+            "name": "Canva: AI Video & Photo Editor",
+            "developer": "Canva",
+            "genre": "Photo & Video",
+            "url": "https://apps.apple.com/us/app/canva-ai-video-photo-editor/id897446215?uo=2"
+          },
+          {
+            "rank": 39,
+            "name": "Cleanup: Phone Storage Cleaner",
+            "developer": "CODEWAY TECHNOLOGIES - FZCO",
+            "genre": "Utilities",
+            "url": "https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943?uo=2"
+          },
+          {
+            "rank": 40,
+            "name": "Discord - Talk, Play, Hang Out",
+            "developer": "Discord Inc.",
+            "genre": "Social Networking",
+            "url": "https://apps.apple.com/us/app/discord-talk-play-hang-out/id985746746?uo=2"
+          },
+          {
+            "rank": 41,
+            "name": "Last War:Survival",
+            "developer": "FUNFLY PTE. LTD.",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/last-war-survival/id6448786147?uo=2"
+          },
+          {
+            "rank": 42,
+            "name": "X",
+            "developer": "X Corp.",
+            "genre": "News",
+            "url": "https://apps.apple.com/us/app/x/id333903271?uo=2"
+          },
+          {
+            "rank": 43,
+            "name": "DramaBox - Stream Drama Shorts",
+            "developer": "STORYMATRIX PTE. LTD.",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/dramabox-stream-drama-shorts/id6445905219?uo=2"
+          },
+          {
+            "rank": 44,
+            "name": "Facetune: Photo & Video Editor",
+            "developer": "Lightricks Ltd.",
+            "genre": "Photo & Video",
+            "url": "https://apps.apple.com/us/app/facetune-photo-video-editor/id1149994032?uo=2"
+          },
+          {
+            "rank": 45,
+            "name": "Free Fire x NARUTO SHIPPUDEN",
+            "developer": "GARENA INTERNATIONAL I PRIVATE LIMITED",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/free-fire-x-naruto-shippuden/id1300146617?uo=2"
+          },
+          {
+            "rank": 46,
+            "name": "Township",
+            "developer": "Playrix",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/township/id638689075?uo=2"
+          },
+          {
+            "rank": 47,
+            "name": "Evony",
+            "developer": "TOP GAMES INC.",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/evony/id1098157959?uo=2"
+          },
+          {
+            "rank": 48,
+            "name": "Hinge Dating App: Match & Date",
+            "developer": "Hinge, Inc.",
+            "genre": "Lifestyle",
+            "url": "https://apps.apple.com/us/app/hinge-dating-app-match-date/id595287172?uo=2"
+          },
+          {
+            "rank": 49,
+            "name": "onX Hunt: GPS Hunting Maps",
+            "developer": "onXmaps, Inc.",
+            "genre": "Navigation",
+            "url": "https://apps.apple.com/us/app/onx-hunt-gps-hunting-maps/id672902340?uo=2"
+          },
+          {
+            "rank": 50,
+            "name": "Gardenscapes",
+            "developer": "Playrix",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/gardenscapes/id1105855019?uo=2"
+          },
+          {
+            "rank": 51,
+            "name": "LADDER Strength Training Plans",
+            "developer": "Ladder Technologies, Inc.",
+            "genre": "Health & Fitness",
+            "url": "https://apps.apple.com/us/app/ladder-strength-training-plans/id1502936453?uo=2"
+          },
+          {
+            "rank": 52,
+            "name": "MyFitnessPal: Calorie Counter",
+            "developer": "MyFitnessPal, Inc.",
+            "genre": "Health & Fitness",
+            "url": "https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718?uo=2"
+          },
+          {
+            "rank": 53,
+            "name": "Amazon Music: Songs & Podcasts",
+            "developer": "AMZN Mobile LLC",
+            "genre": "Music",
+            "url": "https://apps.apple.com/us/app/amazon-music-songs-podcasts/id510855668?uo=2"
+          },
+          {
+            "rank": 54,
+            "name": "Toon Blast",
+            "developer": "Peak Games",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/toon-blast/id1176027022?uo=2"
+          },
+          {
+            "rank": 55,
+            "name": "ReelShort - Stream Drama & TV",
+            "developer": "NewLeaf Publishing",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/reelshort-stream-drama-tv/id1636235979?uo=2"
+          },
+          {
+            "rank": 56,
+            "name": "Clapper: Video, Live, Chat",
+            "developer": "CLAPPER MEDIA GROUP INC.",
+            "genre": "Social Networking",
+            "url": "https://apps.apple.com/us/app/clapper-video-live-chat/id1522122685?uo=2"
+          },
+          {
+            "rank": 57,
+            "name": "BlinkDrama - HD Short Dramas",
+            "developer": "Atlas Ventures Culture & Technology Limited",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043?uo=2"
+          },
+          {
+            "rank": 58,
+            "name": "Pokémon GO",
+            "developer": "Scopely Explore, Inc.",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/pok%C3%A9mon-go/id1094591345?uo=2"
+          },
+          {
+            "rank": 59,
+            "name": "Last Z: Survival Shooter",
+            "developer": "Omnilojo Pte Ltd",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/last-z-survival-shooter/id6503272652?uo=2"
+          },
+          {
+            "rank": 60,
+            "name": "The Zeus Network",
+            "developer": "The Zeus Networks",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/the-zeus-network/id1399446592?uo=2"
+          },
+          {
+            "rank": 61,
+            "name": "Jelly Busters: Puzzle Game",
+            "developer": "Moon Active",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/jelly-busters-puzzle-game/id6756058501?uo=2"
+          },
+          {
+            "rank": 62,
+            "name": "DramaWave - Dramas & Reels",
+            "developer": "SKYWORK AI PTE LTD",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706?uo=2"
+          },
+          {
+            "rank": 63,
+            "name": "Colony Flow!",
+            "developer": "ABI GLOBAL LTD.",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/colony-flow/id6779167923?uo=2"
+          },
+          {
+            "rank": 64,
+            "name": "FaceApp: Perfect Face Editor",
+            "developer": "FaceApp Technology Limited",
+            "genre": "Photo & Video",
+            "url": "https://apps.apple.com/us/app/faceapp-perfect-face-editor/id1180884341?uo=2"
+          },
+          {
+            "rank": 65,
+            "name": "Tasty Travels: Merge Game",
+            "developer": "Century Games Pte. Ltd.",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/tasty-travels-merge-game/id6471045672?uo=2"
+          },
+          {
+            "rank": 66,
+            "name": "Perplexity: AI Agent & Search",
+            "developer": "Perplexity AI, Inc.",
+            "genre": "Productivity",
+            "url": "https://apps.apple.com/us/app/perplexity-ai-agent-search/id1668000334?uo=2"
+          },
+          {
+            "rank": 67,
+            "name": "NYTimes: US and World News",
+            "developer": "The New York Times Company",
+            "genre": "News",
+            "url": "https://apps.apple.com/us/app/nytimes-us-and-world-news/id284862083?uo=2"
+          },
+          {
+            "rank": 68,
+            "name": "SoundCloud: Discover New Music",
+            "developer": "SoundCloud Global Limited & Co KG",
+            "genre": "Music",
+            "url": "https://apps.apple.com/us/app/soundcloud-discover-new-music/id336353151?uo=2"
+          },
+          {
+            "rank": 69,
+            "name": "Match Factory!",
+            "developer": "Peak Games",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/match-factory/id6449094229?uo=2"
+          },
+          {
+            "rank": 70,
+            "name": "Pixel Flow!",
+            "developer": "Loom Games Oyun Yazilim ve Pazarlama Anonim Sirketi",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/pixel-flow/id6751056652?uo=2"
+          },
+          {
+            "rank": 71,
+            "name": "Suno - AI Songs & Music Maker",
+            "developer": "Suno, Inc.",
+            "genre": "Music",
+            "url": "https://apps.apple.com/us/app/suno-ai-songs-music-maker/id6480136315?uo=2"
+          },
+          {
+            "rank": 72,
+            "name": "NYT Games: Wordle & Crossword",
+            "developer": "The New York Times Company",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/nyt-games-wordle-crossword/id307569751?uo=2"
+          },
+          {
+            "rank": 73,
+            "name": "Bumble Dating App: Meet & Date",
+            "developer": "Bumble Holding Limited",
+            "genre": "Lifestyle",
+            "url": "https://apps.apple.com/us/app/bumble-dating-app-meet-date/id930441707?uo=2"
+          },
+          {
+            "rank": 74,
+            "name": "Homescapes: Cafe Makeover",
+            "developer": "Playrix",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/homescapes-cafe-makeover/id1195621598?uo=2"
+          },
+          {
+            "rank": 75,
+            "name": "The Official Wyze App",
+            "developer": "Wyze Labs",
+            "genre": "Lifestyle",
+            "url": "https://apps.apple.com/us/app/the-official-wyze-app/id1288415553?uo=2"
+          },
+          {
+            "rank": 76,
+            "name": "NetShort - Popular Dramas & TV",
+            "developer": "NETSTORY PTE. LTD.",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/netshort-popular-dramas-tv/id6504849169?uo=2"
+          },
+          {
+            "rank": 77,
+            "name": "Coin Master",
+            "developer": "Moon Active",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/coin-master/id406889139?uo=2"
+          },
+          {
+            "rank": 78,
+            "name": "Total Battle: War Strategy",
+            "developer": "Scorewarrior",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/total-battle-war-strategy/id1274132545?uo=2"
+          },
+          {
+            "rank": 79,
+            "name": "Bus Traffic Fever!",
+            "developer": "GOODROID,Inc.",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/bus-traffic-fever/id6759763476?uo=2"
+          },
+          {
+            "rank": 80,
+            "name": "Skylight App",
+            "developer": "Skylight Frame",
+            "genre": "Photo & Video",
+            "url": "https://apps.apple.com/us/app/skylight-app/id1438779037?uo=2"
+          },
+          {
+            "rank": 81,
+            "name": "GameChanger",
+            "developer": "GameChanger Media, Inc.",
+            "genre": "Sports",
+            "url": "https://apps.apple.com/us/app/gamechanger/id1308415878?uo=2"
+          },
+          {
+            "rank": 82,
+            "name": "VibeShort: AI Short Dramas",
+            "developer": "AGILE QUADRANT MEDIA LIMITED",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/vibeshort-ai-short-dramas/id6758667154?uo=2"
+          },
+          {
+            "rank": 83,
+            "name": "Blink Home Monitor",
+            "developer": "Immedia Semiconductor",
+            "genre": "Utilities",
+            "url": "https://apps.apple.com/us/app/blink-home-monitor/id1013961111?uo=2"
+          },
+          {
+            "rank": 84,
+            "name": "Twitch: Live Streaming",
+            "developer": "Twitch Interactive, Inc.",
+            "genre": "Photo & Video",
+            "url": "https://apps.apple.com/us/app/twitch-live-streaming/id460177396?uo=2"
+          },
+          {
+            "rank": 85,
+            "name": "STARZ",
+            "developer": "Starz Entertainment, LLC",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/starz/id550221096?uo=2"
+          },
+          {
+            "rank": 86,
+            "name": "Magic Sort!",
+            "developer": "Grand Games A.Ş.",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/magic-sort/id6499209744?uo=2"
+          },
+          {
+            "rank": 87,
+            "name": "Lightning Link Casino Slots",
+            "developer": "Product Madness",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/lightning-link-casino-slots/id1243005112?uo=2"
+          },
+          {
+            "rank": 88,
+            "name": "Disney Solitaire",
+            "developer": "SuperPlay",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/disney-solitaire/id6475757306?uo=2"
+          },
+          {
+            "rank": 89,
+            "name": "DRAGON BALL Z DOKKAN BATTLE",
+            "developer": "Bandai Namco Entertainment Inc.",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/dragon-ball-z-dokkan-battle/id951627425?uo=2"
+          },
+          {
+            "rank": 90,
+            "name": "Flo Cycle & Period Tracker",
+            "developer": "FLO HEALTH UK LIMITED",
+            "genre": "Health & Fitness",
+            "url": "https://apps.apple.com/us/app/flo-cycle-period-tracker/id1038369065?uo=2"
+          },
+          {
+            "rank": 91,
+            "name": "Acrobat Reader: PDF Editor",
+            "developer": "Adobe Inc.",
+            "genre": "Business",
+            "url": "https://apps.apple.com/us/app/acrobat-reader-pdf-editor/id469337564?uo=2"
+          },
+          {
+            "rank": 92,
+            "name": "Feeld: Open & Curious Dating",
+            "developer": "Feeld Ltd",
+            "genre": "Lifestyle",
+            "url": "https://apps.apple.com/us/app/feeld-open-curious-dating/id887914690?uo=2"
+          },
+          {
+            "rank": 93,
+            "name": "Hole It 3D",
+            "developer": "SUPERSONIC STUDIOS LTD",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/hole-it-3d/id6740699102?uo=2"
+          },
+          {
+            "rank": 94,
+            "name": "Block Out! - Color Sort Puzzle",
+            "developer": "Grand Games A.Ş.",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/block-out-color-sort-puzzle/id6752672568?uo=2"
+          },
+          {
+            "rank": 95,
+            "name": "ViX: TV, Sports and News",
+            "developer": "Univision Communications Inc.",
+            "genre": "Entertainment",
+            "url": "https://apps.apple.com/us/app/vix-tv-sports-and-news/id1531467766?uo=2"
+          },
+          {
+            "rank": 96,
+            "name": "Yarn Loop: Knit Puzzle",
+            "developer": "Combo Games",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/yarn-loop-knit-puzzle/id6755183085?uo=2"
+          },
+          {
+            "rank": 97,
+            "name": "Raya",
+            "developer": "Raya App Inc",
+            "genre": "Lifestyle",
+            "url": "https://apps.apple.com/us/app/raya/id957215308?uo=2"
+          },
+          {
+            "rank": 98,
+            "name": "Strava: Run, Bike, Walk",
+            "developer": "Strava, Inc.",
+            "genre": "Health & Fitness",
+            "url": "https://apps.apple.com/us/app/strava-run-bike-walk/id426826309?uo=2"
+          },
+          {
+            "rank": 99,
+            "name": "Screwdom",
+            "developer": "Zego Global Pte Ltd",
+            "genre": "Games",
+            "url": "https://apps.apple.com/us/app/screwdom/id6740043080?uo=2"
+          },
+          {
+            "rank": 100,
+            "name": "ESPN: Live Sports & Scores",
+            "developer": "Disney",
+            "genre": "Sports",
+            "url": "https://apps.apple.com/us/app/espn-live-sports-scores/id317469184?uo=2"
+          }
+        ]
+      }
+    },
+    "cn": {
+      "free": {
+        "updated": "Tue, 15 Dec 2026 14:32:12 +0000",
+        "rows": [
+          {
+            "rank": 1,
+            "name": "抖音商城-下单返积分、退货包运费",
+            "developer": "Beijing Douyin Technology Co., Ltd.",
+            "genre": "Shopping",
+            "release_date": "2019-11-08",
+            "rating_count": 222952,
+            "avg_rating": 4.07,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3%E5%95%86%E5%9F%8E-%E4%B8%8B%E5%8D%95%E8%BF%94%E7%A7%AF%E5%88%86-%E9%80%80%E8%B4%A7%E5%8C%85%E8%BF%90%E8%B4%B9/id1485191072"
+          },
+          {
+            "rank": 2,
+            "name": "千问 - 阿里AI助手",
+            "developer": "Shanghai Zhixin Puhui Technology Co., Ltd.",
+            "genre": "Productivity",
+            "release_date": "2023-10-31",
+            "rating_count": 397747,
+            "avg_rating": 4.3,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%8D%83%E9%97%AE-%E9%98%BF%E9%87%8Cai%E5%8A%A9%E6%89%8B/id6466733523"
+          },
+          {
+            "rank": 3,
+            "name": "红果漫剧 - 热门精彩漫剧",
+            "developer": "Hainan Yuyue Technology Co., Ltd.",
+            "genre": "Entertainment",
+            "release_date": "2025-12-08",
+            "rating_count": 37670,
+            "avg_rating": 4.48,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7-%E7%83%AD%E9%97%A8%E7%B2%BE%E5%BD%A9%E6%BC%AB%E5%89%A7/id6745890963"
+          },
+          {
+            "rank": 4,
+            "name": "国家网络身份认证",
+            "developer": "中华人民共和国公安部",
+            "genre": "Utilities",
+            "release_date": "2023-06-27",
+            "rating_count": 14624,
+            "avg_rating": 1.74,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%9B%BD%E5%AE%B6%E7%BD%91%E7%BB%9C%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81/id1588080869"
+          },
+          {
+            "rank": 5,
+            "name": "红果短剧 - 好内容多品类随心看",
+            "developer": "Beijing Bimo Liuxiang Technology Co., Ltd.",
+            "genre": "Entertainment",
+            "release_date": "2023-08-13",
+            "rating_count": 10172787,
+            "avg_rating": 4.68,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7-%E5%A5%BD%E5%86%85%E5%AE%B9%E5%A4%9A%E5%93%81%E7%B1%BB%E9%9A%8F%E5%BF%83%E7%9C%8B/id6451407032"
+          },
+          {
+            "rank": 6,
+            "name": "豆包 - 生活工作 AI 助手",
+            "developer": "Beijing Chuntian Zhiyun Technology Co., Ltd.",
+            "genre": "Productivity",
+            "release_date": "2023-08-24",
+            "rating_count": 5979037,
+            "avg_rating": 4.64,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E8%B1%86%E5%8C%85-%E7%94%9F%E6%B4%BB%E5%B7%A5%E4%BD%9C-ai-%E5%8A%A9%E6%89%8B/id6459478672"
+          },
+          {
+            "rank": 7,
+            "name": "电子税务局",
+            "developer": "State Administration of Taxation",
+            "genre": "Finance",
+            "release_date": "2024-04-27",
+            "rating_count": 8023,
+            "avg_rating": 1.37,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%94%B5%E5%AD%90%E7%A8%8E%E5%8A%A1%E5%B1%80/id6468941332"
+          },
+          {
+            "rank": 8,
+            "name": "个人所得税",
+            "developer": "State Administration of Taxation",
+            "genre": "Finance",
+            "release_date": "2018-10-24",
+            "rating_count": 307444,
+            "avg_rating": 3.75,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%B8%AA%E4%BA%BA%E6%89%80%E5%BE%97%E7%A8%8E/id1436002627"
+          },
+          {
+            "rank": 9,
+            "name": "WorkBuddy - AI 办公我帮你",
+            "developer": "Tencent Technology (Shanghai) Company Limited",
+            "genre": "Utilities",
+            "release_date": "2026-05-20",
+            "rating_count": 2400,
+            "avg_rating": 3.6,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/workbuddy-ai-%E5%8A%9E%E5%85%AC%E6%88%91%E5%B8%AE%E4%BD%A0/id6761374913"
+          },
+          {
+            "rank": 10,
+            "name": "汽水音乐 - 随时听好歌",
+            "developer": "Beijing Douyin Technology Co., Ltd.",
+            "genre": "Music",
+            "release_date": "2022-03-03",
+            "rating_count": 542016,
+            "avg_rating": 4.74,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90-%E9%9A%8F%E6%97%B6%E5%90%AC%E5%A5%BD%E6%AD%8C/id1605585211"
+          },
+          {
+            "rank": 11,
+            "name": "多闪",
+            "developer": "Beijing Douyin Technology Co., Ltd.",
+            "genre": "Social Networking",
+            "release_date": "2018-10-06",
+            "rating_count": 314148,
+            "avg_rating": 4.67,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%A4%9A%E9%97%AA/id1435602536"
+          },
+          {
+            "rank": 12,
+            "name": "剪映 - 抖音官方AI创作神器",
+            "developer": "深圳市脸萌科技有限公司",
+            "genre": "Photo & Video",
+            "release_date": "2019-05-21",
+            "rating_count": 22331119,
+            "avg_rating": 4.88,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%89%AA%E6%98%A0-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9ai%E5%88%9B%E4%BD%9C%E7%A5%9E%E5%99%A8/id1458072671"
+          },
+          {
+            "rank": 13,
+            "name": "中国移动（手机营业厅）",
+            "developer": "中移在线",
+            "genre": "Utilities",
+            "release_date": "2012-12-20",
+            "rating_count": 17479277,
+            "avg_rating": 4.6,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8-%E6%89%8B%E6%9C%BA%E8%90%A5%E4%B8%9A%E5%8E%85/id583700738"
+          },
+          {
+            "rank": 14,
+            "name": "云闪付-银行业统一移动支付App",
+            "developer": "中国银联",
+            "genre": "Finance",
+            "release_date": "2013-03-05",
+            "rating_count": 80134,
+            "avg_rating": 2.99,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%BA%91%E9%97%AA%E4%BB%98-%E9%93%B6%E8%A1%8C%E4%B8%9A%E7%BB%9F%E4%B8%80%E7%A7%BB%E5%8A%A8%E6%94%AF%E4%BB%98app/id600273928"
+          },
+          {
+            "rank": 15,
+            "name": "滴滴-打车骑车顺风车火车票租车代驾送货加油充电",
+            "developer": "滴滴出行(北京)网络平台技术有限公司",
+            "genre": "Travel",
+            "release_date": "2012-10-02",
+            "rating_count": 303087,
+            "avg_rating": 4.19,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E6%BB%B4%E6%BB%B4-%E6%89%93%E8%BD%A6%E9%AA%91%E8%BD%A6%E9%A1%BA%E9%A3%8E%E8%BD%A6%E7%81%AB%E8%BD%A6%E7%A5%A8%E7%A7%9F%E8%BD%A6%E4%BB%A3%E9%A9%BE%E9%80%81%E8%B4%A7%E5%8A%A0%E6%B2%B9%E5%85%85%E7%94%B5/id554499054"
+          },
+          {
+            "rank": 16,
+            "name": "闲鱼 - 上闲鱼，赚一笔 !",
+            "developer": "浙江阿里巴巴闲鱼网络科技有限公司",
+            "genre": "Shopping",
+            "release_date": "2012-04-13",
+            "rating_count": 814931,
+            "avg_rating": 4.09,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E9%97%B2%E9%B1%BC-%E4%B8%8A%E9%97%B2%E9%B1%BC-%E8%B5%9A%E4%B8%80%E7%AC%94/id510909506"
+          },
+          {
+            "rank": 17,
+            "name": "腾讯会议-多人实时视频会议软件",
+            "developer": "Tencent Technology (Shanghai) Company Limited",
+            "genre": "Business",
+            "release_date": "2019-12-23",
+            "rating_count": 246966,
+            "avg_rating": 2.19,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E4%BC%9A%E8%AE%AE-%E5%A4%9A%E4%BA%BA%E5%AE%9E%E6%97%B6%E8%A7%86%E9%A2%91%E4%BC%9A%E8%AE%AE%E8%BD%AF%E4%BB%B6/id1484048379"
+          },
+          {
+            "rank": 18,
+            "name": "抖省省 - 抖音官方团购平台",
+            "developer": "Beijing Douyin Technology Co., Ltd.",
+            "genre": "Shopping",
+            "release_date": "2026-02-10",
+            "rating_count": 11115,
+            "avg_rating": 4.16,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E6%8A%96%E7%9C%81%E7%9C%81-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9%E5%9B%A2%E8%B4%AD%E5%B9%B3%E5%8F%B0/id6756863766"
+          },
+          {
+            "rank": 19,
+            "name": "夸克-AI旗舰应用",
+            "developer": "广州市动悦信息技术有限公司",
+            "genre": "Utilities",
+            "release_date": "2016-11-01",
+            "rating_count": 666898,
+            "avg_rating": 4.28,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%A4%B8%E5%85%8B-ai%E6%97%97%E8%88%B0%E5%BA%94%E7%94%A8/id1160172628"
+          },
+          {
+            "rank": 20,
+            "name": "阿里巴巴(1688)-货源批发采购进货市场",
+            "developer": "杭州阿里巴巴广告有限公司",
+            "genre": "Shopping",
+            "release_date": "2012-03-09",
+            "rating_count": 397855,
+            "avg_rating": 4.21,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-1688-%E8%B4%A7%E6%BA%90%E6%89%B9%E5%8F%91%E9%87%87%E8%B4%AD%E8%BF%9B%E8%B4%A7%E5%B8%82%E5%9C%BA/id507097717"
+          },
+          {
+            "rank": 21,
+            "name": "京东-又好又便宜",
+            "developer": "Beijing Jingdong Century Trading Co., Ltd.",
+            "genre": "Shopping",
+            "release_date": "2011-01-31",
+            "rating_count": 767586,
+            "avg_rating": 3.94,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%BA%AC%E4%B8%9C-%E5%8F%88%E5%A5%BD%E5%8F%88%E4%BE%BF%E5%AE%9C/id414245413"
+          },
+          {
+            "rank": 22,
+            "name": "百度网盘",
+            "developer": "Beijing Duyou Science and Technology Co.,Ltd.",
+            "genre": "Productivity",
+            "release_date": "2012-09-18",
+            "rating_count": 933854,
+            "avg_rating": 4.13,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98/id547166701"
+          },
+          {
+            "rank": 23,
+            "name": "迅雷-高速传输,网盘,4K原画",
+            "developer": "深圳市迅雷网络技术有限公司",
+            "genre": "Productivity",
+            "release_date": "2020-06-22",
+            "rating_count": 118608,
+            "avg_rating": 4.32,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E8%BF%85%E9%9B%B7-%E9%AB%98%E9%80%9F%E4%BC%A0%E8%BE%93-%E7%BD%91%E7%9B%98-4k%E5%8E%9F%E7%94%BB/id1503466530"
+          },
+          {
+            "rank": 24,
+            "name": "中国农业银行",
+            "developer": "中国农业银行",
+            "genre": "Finance",
+            "release_date": "2012-04-11",
+            "rating_count": 4971995,
+            "avg_rating": 4.81,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E5%86%9C%E4%B8%9A%E9%93%B6%E8%A1%8C/id515651240"
+          },
+          {
+            "rank": 25,
+            "name": "交管12123",
+            "developer": "公安部交通管理科学研究所",
+            "genre": "Lifestyle",
+            "release_date": "2016-01-24",
+            "rating_count": 3079194,
+            "avg_rating": 4.87,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%BA%A4%E7%AE%A112123/id1039727169"
+          },
+          {
+            "rank": 26,
+            "name": "扫描全能王-手机扫描仪 & PDF图片转文字",
+            "developer": "INTSIG Information Co., Ltd",
+            "genre": "Productivity",
+            "release_date": "2010-08-28",
+            "rating_count": 6809275,
+            "avg_rating": 4.91,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B-%E6%89%8B%E6%9C%BA%E6%89%AB%E6%8F%8F%E4%BB%AA-pdf%E5%9B%BE%E7%89%87%E8%BD%AC%E6%96%87%E5%AD%97/id388627783"
+          },
+          {
+            "rank": 27,
+            "name": "铁路12306",
+            "developer": "中国铁道科学研究院集团有限公司",
+            "genre": "Travel",
+            "release_date": "2013-09-30",
+            "rating_count": 137154,
+            "avg_rating": 2.9,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E9%93%81%E8%B7%AF12306/id564818797"
+          },
+          {
+            "rank": 28,
+            "name": "得物 - 得到美好事物",
+            "developer": "Shanghai Dewu Information Group Co., Ltd.",
+            "genre": "Sports",
+            "release_date": "2015-07-24",
+            "rating_count": 5437814,
+            "avg_rating": 4.71,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%BE%97%E7%89%A9-%E5%BE%97%E5%88%B0%E7%BE%8E%E5%A5%BD%E4%BA%8B%E7%89%A9/id1012871328"
+          },
+          {
+            "rank": 29,
+            "name": "醒图 - 全能修图神器",
+            "developer": "深圳市脸萌科技有限公司",
+            "genre": "Photo & Video",
+            "release_date": "2020-03-03",
+            "rating_count": 633326,
+            "avg_rating": 4.78,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E9%86%92%E5%9B%BE-%E5%85%A8%E8%83%BD%E4%BF%AE%E5%9B%BE%E7%A5%9E%E5%99%A8/id1500526240"
+          },
+          {
+            "rank": 30,
+            "name": "中国工商银行",
+            "developer": "Industrial and Commercial Bank of China",
+            "genre": "Finance",
+            "release_date": "2011-03-25",
+            "rating_count": 7089251,
+            "avg_rating": 4.84,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%95%86%E9%93%B6%E8%A1%8C/id423514795"
+          },
+          {
+            "rank": 31,
+            "name": "微店",
+            "developer": "Beijing Koudai Technology Co., Ltd.",
+            "genre": "Shopping",
+            "release_date": "2014-11-18",
+            "rating_count": 594172,
+            "avg_rating": 4.84,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%BE%AE%E5%BA%97/id860384719"
+          },
+          {
+            "rank": 32,
+            "name": "番茄小说 - 热门漫剧全本小说电子书阅读器",
+            "developer": "Beijing Zhending Technology Co., Ltd.",
+            "genre": "Book",
+            "release_date": "2019-07-04",
+            "rating_count": 5401108,
+            "avg_rating": 4.77,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4-%E7%83%AD%E9%97%A8%E6%BC%AB%E5%89%A7%E5%85%A8%E6%9C%AC%E5%B0%8F%E8%AF%B4%E7%94%B5%E5%AD%90%E4%B9%A6%E9%98%85%E8%AF%BB%E5%99%A8/id1468454200"
+          },
+          {
+            "rank": 33,
+            "name": "哔哩哔哩-弹幕番剧直播高清视频",
+            "developer": "bilibili",
+            "genre": "Entertainment",
+            "release_date": "2013-11-09",
+            "rating_count": 7744734,
+            "avg_rating": 4.77,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9-%E5%BC%B9%E5%B9%95%E7%95%AA%E5%89%A7%E7%9B%B4%E6%92%AD%E9%AB%98%E6%B8%85%E8%A7%86%E9%A2%91/id736536022"
+          },
+          {
+            "rank": 34,
+            "name": "小红书 - 你的生活兴趣社区",
+            "developer": "Xingin",
+            "genre": "Social Networking",
+            "release_date": "2013-12-05",
+            "rating_count": 21244959,
+            "avg_rating": 4.88,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E4%BD%A0%E7%9A%84%E7%94%9F%E6%B4%BB%E5%85%B4%E8%B6%A3%E7%A4%BE%E5%8C%BA/id741292507"
+          },
+          {
+            "rank": 35,
+            "name": "中国电信-全国统一官方服务平台",
+            "developer": "CHINA TELECOM Corporation Ltd.",
+            "genre": "Utilities",
+            "release_date": "2012-07-17",
+            "rating_count": 4200023,
+            "avg_rating": 4.73,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E7%94%B5%E4%BF%A1-%E5%85%A8%E5%9B%BD%E7%BB%9F%E4%B8%80%E5%AE%98%E6%96%B9%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0/id513836029"
+          },
+          {
+            "rank": 36,
+            "name": "高德地图-高德打车,导航公交地铁出行",
+            "developer": "AutoNavi Information Technology Co. Ltd.",
+            "genre": "Navigation",
+            "release_date": "2011-09-08",
+            "rating_count": 27466395,
+            "avg_rating": 4.86,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE-%E9%AB%98%E5%BE%B7%E6%89%93%E8%BD%A6-%E5%AF%BC%E8%88%AA%E5%85%AC%E4%BA%A4%E5%9C%B0%E9%93%81%E5%87%BA%E8%A1%8C/id461703208"
+          },
+          {
+            "rank": 37,
+            "name": "美团-问美团，都安排",
+            "developer": "美团",
+            "genre": "Lifestyle",
+            "release_date": "2011-03-13",
+            "rating_count": 1169287,
+            "avg_rating": 4.36,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%BE%8E%E5%9B%A2-%E9%97%AE%E7%BE%8E%E5%9B%A2-%E9%83%BD%E5%AE%89%E6%8E%92/id423084029"
+          },
+          {
+            "rank": 38,
+            "name": "今日水印相机-时间地点经纬度打卡拍照",
+            "developer": "北京小嘿科技有限责任公司",
+            "genre": "Photo & Video",
+            "release_date": "2017-12-08",
+            "rating_count": 2086715,
+            "avg_rating": 4.87,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%BB%8A%E6%97%A5%E6%B0%B4%E5%8D%B0%E7%9B%B8%E6%9C%BA-%E6%97%B6%E9%97%B4%E5%9C%B0%E7%82%B9%E7%BB%8F%E7%BA%AC%E5%BA%A6%E6%89%93%E5%8D%A1%E6%8B%8D%E7%85%A7/id1319071502"
+          },
+          {
+            "rank": 39,
+            "name": "同程旅行-订酒店机票火车票,低价打车",
+            "developer": "Tongcheng Network Technology Co., Ltd.",
+            "genre": "Travel",
+            "release_date": "2011-11-04",
+            "rating_count": 257488,
+            "avg_rating": 4.67,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%90%8C%E7%A8%8B%E6%97%85%E8%A1%8C-%E8%AE%A2%E9%85%92%E5%BA%97%E6%9C%BA%E7%A5%A8%E7%81%AB%E8%BD%A6%E7%A5%A8-%E4%BD%8E%E4%BB%B7%E6%89%93%E8%BD%A6/id475966832"
+          },
+          {
+            "rank": 40,
+            "name": "UC浏览器-随心搜·畅快看",
+            "developer": "UCWeb Mobile Private Limited",
+            "genre": "Utilities",
+            "release_date": "2013-01-05",
+            "rating_count": 1494978,
+            "avg_rating": 4.61,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/uc%E6%B5%8F%E8%A7%88%E5%99%A8-%E9%9A%8F%E5%BF%83%E6%90%9C-%E7%95%85%E5%BF%AB%E7%9C%8B/id586871187"
+          },
+          {
+            "rank": 41,
+            "name": "QQ邮箱",
+            "developer": "Tencent Technology (Shenzhen) Company Limited",
+            "genre": "Productivity",
+            "release_date": "2011-10-24",
+            "rating_count": 47009,
+            "avg_rating": 3.83,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/qq%E9%82%AE%E7%AE%B1/id473225145"
+          },
+          {
+            "rank": 42,
+            "name": "企业微信",
+            "developer": "Tencent Technology (Shenzhen) Company Limited",
+            "genre": "Business",
+            "release_date": "2016-04-18",
+            "rating_count": 177317,
+            "avg_rating": 2.85,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1/id1087897068"
+          },
+          {
+            "rank": 43,
+            "name": "转转-二手官方验",
+            "developer": "Zhuanzhuan Co.,Ltd.",
+            "genre": "Shopping",
+            "release_date": "2015-10-13",
+            "rating_count": 3264395,
+            "avg_rating": 4.67,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E8%BD%AC%E8%BD%AC-%E4%BA%8C%E6%89%8B%E5%AE%98%E6%96%B9%E9%AA%8C/id1002355194"
+          },
+          {
+            "rank": 44,
+            "name": "中国建设银行",
+            "developer": "中国建设银行",
+            "genre": "Finance",
+            "release_date": "2010-10-18",
+            "rating_count": 1326109,
+            "avg_rating": 4.72,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E5%BB%BA%E8%AE%BE%E9%93%B6%E8%A1%8C/id391965015"
+          },
+          {
+            "rank": 45,
+            "name": "大众点评 - 吃喝玩乐指南",
+            "developer": "Hanhai Information Technology (Shanghai) Co.Ltd",
+            "genre": "Lifestyle",
+            "release_date": "2010-01-20",
+            "rating_count": 2507529,
+            "avg_rating": 4.87,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%A4%A7%E4%BC%97%E7%82%B9%E8%AF%84-%E5%90%83%E5%96%9D%E7%8E%A9%E4%B9%90%E6%8C%87%E5%8D%97/id351091731"
+          },
+          {
+            "rank": 46,
+            "name": "腾讯视频-《雪中悍刀行》独播",
+            "developer": "Tencent Technology (Shenzhen) Company Limited",
+            "genre": "Entertainment",
+            "release_date": "2011-09-09",
+            "rating_count": 21547095,
+            "avg_rating": 4.7,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91-%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C-%E7%8B%AC%E6%92%AD/id458318329"
+          },
+          {
+            "rank": 47,
+            "name": "淘宝-万能的淘宝！",
+            "developer": "浙江淘宝网络有限公司",
+            "genre": "Shopping",
+            "release_date": "2010-09-04",
+            "rating_count": 1826299,
+            "avg_rating": 4.13,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E6%B7%98%E5%AE%9D-%E4%B8%87%E8%83%BD%E7%9A%84%E6%B7%98%E5%AE%9D/id387682726"
+          },
+          {
+            "rank": 48,
+            "name": "拼多多 - 多多买菜，百亿补贴",
+            "developer": "上海寻梦信息技术有限公司",
+            "genre": "Shopping",
+            "release_date": "2015-10-29",
+            "rating_count": 3604637,
+            "avg_rating": 2.9,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E6%8B%BC%E5%A4%9A%E5%A4%9A-%E5%A4%9A%E5%A4%9A%E4%B9%B0%E8%8F%9C-%E7%99%BE%E4%BA%BF%E8%A1%A5%E8%B4%B4/id1044283059"
+          },
+          {
+            "rank": 49,
+            "name": "支付宝-你的AI生活伙伴",
+            "developer": "Alipay (Hangzhou) Technology Co., Ltd.",
+            "genre": "Lifestyle",
+            "release_date": "2009-10-15",
+            "rating_count": 1149510,
+            "avg_rating": 4.13,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E6%94%AF%E4%BB%98%E5%AE%9D-%E4%BD%A0%E7%9A%84ai%E7%94%9F%E6%B4%BB%E4%BC%99%E4%BC%B4/id333206289"
+          },
+          {
+            "rank": 50,
+            "name": "快手",
+            "developer": "Beijing Kwai Technology Co., Ltd.",
+            "genre": "Entertainment",
+            "release_date": "2011-07-01",
+            "rating_count": 17127591,
+            "avg_rating": 4.84,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%BF%AB%E6%89%8B/id440948110"
+          },
+          {
+            "rank": 51,
+            "name": "夸克网盘-Live图无损，极速无广",
+            "developer": "广州市动悦信息技术有限公司",
+            "genre": "Productivity",
+            "release_date": "2026-02-05",
+            "rating_count": 4651,
+            "avg_rating": 4.32,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98-live%E5%9B%BE%E6%97%A0%E6%8D%9F-%E6%9E%81%E9%80%9F%E6%97%A0%E5%B9%BF/id6755949705"
+          },
+          {
+            "rank": 52,
+            "name": "QQ",
+            "developer": "Tencent Technology (Shenzhen) Company Limited",
+            "genre": "Social Networking",
+            "release_date": "2011-06-23",
+            "rating_count": 2292725,
+            "avg_rating": 3.91,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/qq/id444934666"
+          },
+          {
+            "rank": 53,
+            "name": "BOSS直聘-招聘求职找工作招人",
+            "developer": "北京华品博睿网络技术有限公司",
+            "genre": "Business",
+            "release_date": "2014-07-13",
+            "rating_count": 10048264,
+            "avg_rating": 4.7,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/boss%E7%9B%B4%E8%81%98-%E6%8B%9B%E8%81%98%E6%B1%82%E8%81%8C%E6%89%BE%E5%B7%A5%E4%BD%9C%E6%8B%9B%E4%BA%BA/id887314963"
+          },
+          {
+            "rank": 54,
+            "name": "邮储银行",
+            "developer": "中国邮政储蓄银行",
+            "genre": "Finance",
+            "release_date": "2012-01-29",
+            "rating_count": 679307,
+            "avg_rating": 4.69,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E9%82%AE%E5%82%A8%E9%93%B6%E8%A1%8C/id493489515"
+          },
+          {
+            "rank": 55,
+            "name": "抖音",
+            "developer": "Beijing Douyin Technology Co., Ltd.",
+            "genre": "Entertainment",
+            "release_date": "2016-09-26",
+            "rating_count": 52126475,
+            "avg_rating": 4.87,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3/id1142110895"
+          },
+          {
+            "rank": 56,
+            "name": "中国银行",
+            "developer": "中国银行股份有限公司",
+            "genre": "Finance",
+            "release_date": "2010-11-03",
+            "rating_count": 62375,
+            "avg_rating": 3.04,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E9%93%B6%E8%A1%8C/id399608199"
+          },
+          {
+            "rank": 57,
+            "name": "招商银行",
+            "developer": "招商银行",
+            "genre": "Finance",
+            "release_date": "2010-10-07",
+            "rating_count": 6322007,
+            "avg_rating": 4.88,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E6%8B%9B%E5%95%86%E9%93%B6%E8%A1%8C/id392899425"
+          },
+          {
+            "rank": 58,
+            "name": "快手极速版",
+            "developer": "华艺汇龙",
+            "genre": "Photo & Video",
+            "release_date": "2019-08-16",
+            "rating_count": 5073974,
+            "avg_rating": 4.83,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%BF%AB%E6%89%8B%E6%9E%81%E9%80%9F%E7%89%88/id1472502819"
+          },
+          {
+            "rank": 59,
+            "name": "WPS Office - 智能AI办公助手",
+            "developer": "金山办公软件",
+            "genre": "Productivity",
+            "release_date": "2013-02-25",
+            "rating_count": 1936277,
+            "avg_rating": 4.79,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/wps-office-%E6%99%BA%E8%83%BDai%E5%8A%9E%E5%85%AC%E5%8A%A9%E6%89%8B/id599852710"
+          },
+          {
+            "rank": 60,
+            "name": "国家医保服务平台",
+            "developer": "National Healthcare Security Administration",
+            "genre": "Medical",
+            "release_date": "2020-01-06",
+            "rating_count": 20110,
+            "avg_rating": 2.18,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%9B%BD%E5%AE%B6%E5%8C%BB%E4%BF%9D%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0/id1490383593"
+          },
+          {
+            "rank": 61,
+            "name": "钉钉",
+            "developer": "DingTalk Technology Co., Ltd.",
+            "genre": "Business",
+            "release_date": "2014-12-02",
+            "rating_count": 2872845,
+            "avg_rating": 2.35,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E9%92%89%E9%92%89/id930368978"
+          },
+          {
+            "rank": 62,
+            "name": "CLIFF: AI Drama",
+            "developer": "Netty Co., Ltd.",
+            "genre": "Entertainment",
+            "release_date": "2026-10-21",
+            "rating_count": 72,
+            "avg_rating": 3.58,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/cliff-ai-drama/id6810959713"
+          },
+          {
+            "rank": 63,
+            "name": "网上国网",
+            "developer": "国家电网有限公司客户服务中心",
+            "genre": "Lifestyle",
+            "release_date": "2018-12-31",
+            "rating_count": 138027,
+            "avg_rating": 4.66,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%BD%91%E4%B8%8A%E5%9B%BD%E7%BD%91/id1438998315"
+          },
+          {
+            "rank": 64,
+            "name": "米家",
+            "developer": "Beijing Xiaomi Co., Ltd",
+            "genre": "Lifestyle",
+            "release_date": "2015-01-27",
+            "rating_count": 296327,
+            "avg_rating": 4.58,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%B1%B3%E5%AE%B6/id957323480"
+          },
+          {
+            "rank": 65,
+            "name": "蚂蚁阿福-蚂蚁旗下AI健康助手",
+            "developer": "Ant Yikang (Guangzhou) Information Technology Co., Ltd.",
+            "genre": "Medical",
+            "release_date": "2025-07-16",
+            "rating_count": 59845,
+            "avg_rating": 4.24,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E8%9A%82%E8%9A%81%E9%98%BF%E7%A6%8F-%E8%9A%82%E8%9A%81%E6%97%97%E4%B8%8Bai%E5%81%A5%E5%BA%B7%E5%8A%A9%E6%89%8B/id6743828427"
+          },
+          {
+            "rank": 66,
+            "name": "飞书 - 字节跳动旗下 AI 工作平台",
+            "developer": "Beijing Feishu Technology Co., Ltd.",
+            "genre": "Business",
+            "release_date": "2018-07-30",
+            "rating_count": 35468,
+            "avg_rating": 4.04,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E9%A3%9E%E4%B9%A6-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E6%97%97%E4%B8%8B-ai-%E5%B7%A5%E4%BD%9C%E5%B9%B3%E5%8F%B0/id1401729613"
+          },
+          {
+            "rank": 67,
+            "name": "京东金融-黄金基金理财借贷保险一站式平台",
+            "developer": "Beijing Jingdong Financial Technology Holdings Co., Ltd.",
+            "genre": "Finance",
+            "release_date": "2014-07-15",
+            "rating_count": 278495,
+            "avg_rating": 4.39,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%BA%AC%E4%B8%9C%E9%87%91%E8%9E%8D-%E9%BB%84%E9%87%91%E5%9F%BA%E9%87%91%E7%90%86%E8%B4%A2%E5%80%9F%E8%B4%B7%E4%BF%9D%E9%99%A9%E4%B8%80%E7%AB%99%E5%BC%8F%E5%B9%B3%E5%8F%B0/id895682747"
+          },
+          {
+            "rank": 68,
+            "name": "网易云音乐-数亿音乐畅听",
+            "developer": "杭州网易云音乐科技有限公司",
+            "genre": "Music",
+            "release_date": "2013-01-24",
+            "rating_count": 2825823,
+            "avg_rating": 4.67,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90-%E6%95%B0%E4%BA%BF%E9%9F%B3%E4%B9%90%E7%95%85%E5%90%AC/id590338362"
+          },
+          {
+            "rank": 69,
+            "name": "DeepSeek - AI 智能助手",
+            "developer": "杭州深度求索人工智能基础技术研究有限公司",
+            "genre": "Productivity",
+            "release_date": "2025-01-10",
+            "rating_count": 102981,
+            "avg_rating": 3.78,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/deepseek-ai-%E6%99%BA%E8%83%BD%E5%8A%A9%E6%89%8B/id6737597349"
+          },
+          {
+            "rank": 70,
+            "name": "中国联通",
+            "developer": "China United Network Communications Corporation Limited",
+            "genre": "Utilities",
+            "release_date": "2011-03-15",
+            "rating_count": 225654,
+            "avg_rating": 3.23,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E8%81%94%E9%80%9A/id416457422"
+          },
+          {
+            "rank": 71,
+            "name": "QQ浏览器-腾讯AI浏览器",
+            "developer": "Tencent Technology (Shenzhen) Company Limited",
+            "genre": "Utilities",
+            "release_date": "2010-06-16",
+            "rating_count": 811083,
+            "avg_rating": 4.47,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/qq%E6%B5%8F%E8%A7%88%E5%99%A8-%E8%85%BE%E8%AE%AFai%E6%B5%8F%E8%A7%88%E5%99%A8/id370139302"
+          },
+          {
+            "rank": 72,
+            "name": "盒马 - 鲜美生活",
+            "developer": "Shanghai Heli Network Technical Service Co., Ltd.",
+            "genre": "Food & Drink",
+            "release_date": "2016-01-06",
+            "rating_count": 3400587,
+            "avg_rating": 4.95,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%9B%92%E9%A9%AC-%E9%B2%9C%E7%BE%8E%E7%94%9F%E6%B4%BB/id1063183999"
+          },
+          {
+            "rank": 73,
+            "name": "山姆会员商店",
+            "developer": "沃尔玛(中国)投资有限公司",
+            "genre": "Shopping",
+            "release_date": "2014-02-17",
+            "rating_count": 413899,
+            "avg_rating": 4.89,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%B1%B1%E5%A7%86%E4%BC%9A%E5%91%98%E5%95%86%E5%BA%97/id818237113"
+          },
+          {
+            "rank": 74,
+            "name": "多邻国Duolingo英语日语法语",
+            "developer": "Duolingo",
+            "genre": "Education",
+            "release_date": "2012-11-13",
+            "rating_count": 1740465,
+            "avg_rating": 4.77,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%A4%9A%E9%82%BB%E5%9B%BDduolingo%E8%8B%B1%E8%AF%AD%E6%97%A5%E8%AF%AD%E6%B3%95%E8%AF%AD/id570060128"
+          },
+          {
+            "rank": 75,
+            "name": "唯品会",
+            "developer": "Guangzhou Vipshop E-Commerce Co.,Ltd.",
+            "genre": "Shopping",
+            "release_date": "2011-04-04",
+            "rating_count": 4761961,
+            "avg_rating": 4.88,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%94%AF%E5%93%81%E4%BC%9A/id417200582"
+          },
+          {
+            "rank": 76,
+            "name": "爱奇艺-《两京十五日》成毅领衔全网独播",
+            "developer": "iQiYi",
+            "genre": "Entertainment",
+            "release_date": "2010-09-26",
+            "rating_count": 26218320,
+            "avg_rating": 4.72,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%88%B1%E5%A5%87%E8%89%BA-%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5-%E6%88%90%E6%AF%85%E9%A2%86%E8%A1%94%E5%85%A8%E7%BD%91%E7%8B%AC%E6%92%AD/id393765873"
+          },
+          {
+            "rank": 77,
+            "name": "美图秀秀:视频/图片/Live人像精修工具",
+            "developer": "Meitu Technology Co., Ltd.",
+            "genre": "Photo & Video",
+            "release_date": "2011-02-15",
+            "rating_count": 12867825,
+            "avg_rating": 4.89,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80-%E8%A7%86%E9%A2%91-%E5%9B%BE%E7%89%87-live%E4%BA%BA%E5%83%8F%E7%B2%BE%E4%BF%AE%E5%B7%A5%E5%85%B7/id416048305"
+          },
+          {
+            "rank": 78,
+            "name": "即梦AI - 抖音旗下AI图片和视频工具",
+            "developer": "深圳市脸萌科技有限公司",
+            "genre": "Photo & Video",
+            "release_date": "2024-08-05",
+            "rating_count": 24535,
+            "avg_rating": 4.14,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%8D%B3%E6%A2%A6ai-%E6%8A%96%E9%9F%B3%E6%97%97%E4%B8%8Bai%E5%9B%BE%E7%89%87%E5%92%8C%E8%A7%86%E9%A2%91%E5%B7%A5%E5%85%B7/id6503676563"
+          },
+          {
+            "rank": 79,
+            "name": "微博",
+            "developer": "SINA Corporation",
+            "genre": "Social Networking",
+            "release_date": "2010-01-27",
+            "rating_count": 1005917,
+            "avg_rating": 2.52,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%BE%AE%E5%8D%9A/id350962117"
+          },
+          {
+            "rank": 80,
+            "name": "微信",
+            "developer": "WeChat",
+            "genre": "Social Networking",
+            "release_date": "2011-01-21",
+            "rating_count": 8162047,
+            "avg_rating": 4.14,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%BE%AE%E4%BF%A1/id414478124"
+          },
+          {
+            "rank": 81,
+            "name": "DJI Mimo",
+            "developer": "DJI",
+            "genre": "Photo & Video",
+            "release_date": "2018-12-12",
+            "rating_count": 404914,
+            "avg_rating": 4.92,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/dji-mimo/id1431720653"
+          },
+          {
+            "rank": 82,
+            "name": "58同城-招聘求职找工作家政租房二手房二手车",
+            "developer": "北京城市网邻信息技术有限公司",
+            "genre": "Lifestyle",
+            "release_date": "2011-12-07",
+            "rating_count": 1363496,
+            "avg_rating": 4.55,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/58%E5%90%8C%E5%9F%8E-%E6%8B%9B%E8%81%98%E6%B1%82%E8%81%8C%E6%89%BE%E5%B7%A5%E4%BD%9C%E5%AE%B6%E6%94%BF%E7%A7%9F%E6%88%BF%E4%BA%8C%E6%89%8B%E6%88%BF%E4%BA%8C%E6%89%8B%E8%BD%A6/id480079300"
+          },
+          {
+            "rank": 83,
+            "name": "携程旅行-订酒店机票火车票",
+            "developer": "Shanghai Ctrip Commerce Co.,Ltd",
+            "genre": "Travel",
+            "release_date": "2010-07-09",
+            "rating_count": 1774418,
+            "avg_rating": 4.65,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E6%90%BA%E7%A8%8B%E6%97%85%E8%A1%8C-%E8%AE%A2%E9%85%92%E5%BA%97%E6%9C%BA%E7%A5%A8%E7%81%AB%E8%BD%A6%E7%A5%A8/id379395415"
+          },
+          {
+            "rank": 84,
+            "name": "百度-AI智能搜索",
+            "developer": "Beijing Baidu Netcom Science & Technology Co.,Ltd",
+            "genre": "Utilities",
+            "release_date": "2010-08-30",
+            "rating_count": 7875731,
+            "avg_rating": 4.61,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%99%BE%E5%BA%A6-ai%E6%99%BA%E8%83%BD%E6%90%9C%E7%B4%A2/id382201985"
+          },
+          {
+            "rank": 85,
+            "name": "小象超市",
+            "developer": "Beijing Baobao Eat Better Food and Dining Management Co., Ltd.",
+            "genre": "Food & Drink",
+            "release_date": "2019-01-06",
+            "rating_count": 50311,
+            "avg_rating": 4.75,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%B0%8F%E8%B1%A1%E8%B6%85%E5%B8%82/id1444411068"
+          },
+          {
+            "rank": 86,
+            "name": "美颜相机 - 双摄拍照，大家都在玩！",
+            "developer": "Meitu Technology Co., Ltd.",
+            "genre": "Photo & Video",
+            "release_date": "2013-01-27",
+            "rating_count": 1045851,
+            "avg_rating": 4.84,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%BE%8E%E9%A2%9C%E7%9B%B8%E6%9C%BA-%E5%8F%8C%E6%91%84%E6%8B%8D%E7%85%A7-%E5%A4%A7%E5%AE%B6%E9%83%BD%E5%9C%A8%E7%8E%A9/id592331499"
+          },
+          {
+            "rank": 87,
+            "name": "学信网",
+            "developer": "中国高等教育学生信息网(学信网)",
+            "genre": "Education",
+            "release_date": "2019-11-28",
+            "rating_count": 714545,
+            "avg_rating": 4.58,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%AD%A6%E4%BF%A1%E7%BD%91/id1488854568"
+          },
+          {
+            "rank": 88,
+            "name": "QQ音乐 - 听我想听",
+            "developer": "Tencent Technology (Shenzhen) Company Limited",
+            "genre": "Music",
+            "release_date": "2011-03-11",
+            "rating_count": 2192152,
+            "avg_rating": 4.62,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/qq%E9%9F%B3%E4%B9%90-%E5%90%AC%E6%88%91%E6%83%B3%E5%90%AC/id414603431"
+          },
+          {
+            "rank": 89,
+            "name": "美的美居",
+            "developer": "Midea Group Co., Ltd.",
+            "genre": "Lifestyle",
+            "release_date": "2015-01-23",
+            "rating_count": 22670,
+            "avg_rating": 3.97,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%BE%8E%E7%9A%84%E7%BE%8E%E5%B1%85/id948600146"
+          },
+          {
+            "rank": 90,
+            "name": "平安好车主—奔赴美好生活",
+            "developer": "中国平安财产保险股份有限公司",
+            "genre": "Lifestyle",
+            "release_date": "2014-09-28",
+            "rating_count": 50158,
+            "avg_rating": 3.7,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%B9%B3%E5%AE%89%E5%A5%BD%E8%BD%A6%E4%B8%BB-%E5%A5%94%E8%B5%B4%E7%BE%8E%E5%A5%BD%E7%94%9F%E6%B4%BB/id796339836"
+          },
+          {
+            "rank": 91,
+            "name": "TestFlight",
+            "developer": "Apple",
+            "genre": "Developer Tools",
+            "release_date": "2014-09-09",
+            "rating_count": 12263077,
+            "avg_rating": 4.83,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/testflight/id899247664"
+          },
+          {
+            "rank": 92,
+            "name": "Google Chrome",
+            "developer": "Google",
+            "genre": "Utilities",
+            "release_date": "2012-06-28",
+            "rating_count": 346482,
+            "avg_rating": 4.64,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/google-chrome/id535886823"
+          },
+          {
+            "rank": 93,
+            "name": "倒数日 · Days Matter",
+            "developer": "iDaily Corp.",
+            "genre": "Productivity",
+            "release_date": "2010-12-14",
+            "rating_count": 2770714,
+            "avg_rating": 4.83,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%80%92%E6%95%B0%E6%97%A5-days-matter/id406170251"
+          },
+          {
+            "rank": 94,
+            "name": "酷狗音乐 - 就是歌多",
+            "developer": "Guangzhou KuGou Technology CO. , LTD",
+            "genre": "Music",
+            "release_date": "2011-11-01",
+            "rating_count": 14316709,
+            "avg_rating": 4.85,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90-%E5%B0%B1%E6%98%AF%E6%AD%8C%E5%A4%9A/id472208016"
+          },
+          {
+            "rank": 95,
+            "name": "去哪儿旅行-订酒店机票火车票",
+            "developer": "Beijing Qunar Information Technology Company Limit",
+            "genre": "Travel",
+            "release_date": "2010-10-12",
+            "rating_count": 647714,
+            "avg_rating": 4.73,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E5%8E%BB%E5%93%AA%E5%84%BF%E6%97%85%E8%A1%8C-%E8%AE%A2%E9%85%92%E5%BA%97%E6%9C%BA%E7%A5%A8%E7%81%AB%E8%BD%A6%E7%A5%A8/id395096736"
+          },
+          {
+            "rank": 96,
+            "name": "Apple 支持",
+            "developer": "Apple",
+            "genre": "Utilities",
+            "release_date": "2017-01-31",
+            "rating_count": 36326,
+            "avg_rating": 3.72,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/apple-%E6%94%AF%E6%8C%81/id1130498044"
+          },
+          {
+            "rank": 97,
+            "name": "解压专家 - DZIP ZIP RAR 7Z 快速解压和压缩",
+            "developer": "Little Sweet Technology Co., Ltd.",
+            "genre": "Productivity",
+            "release_date": "2018-07-28",
+            "rating_count": 790593,
+            "avg_rating": 4.85,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E8%A7%A3%E5%8E%8B%E4%B8%93%E5%AE%B6-dzip-zip-rar-7z-%E5%BF%AB%E9%80%9F%E8%A7%A3%E5%8E%8B%E5%92%8C%E5%8E%8B%E7%BC%A9/id1400133654"
+          },
+          {
+            "rank": 98,
+            "name": "航旅纵横-民航官方直销平台",
+            "developer": "China Travelsky Technology Limited",
+            "genre": "Travel",
+            "release_date": "2011-12-09",
+            "rating_count": 558622,
+            "avg_rating": 4.84,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E8%88%AA%E6%97%85%E7%BA%B5%E6%A8%AA-%E6%B0%91%E8%88%AA%E5%AE%98%E6%96%B9%E7%9B%B4%E9%94%80%E5%B9%B3%E5%8F%B0/id480161784"
+          },
+          {
+            "rank": 99,
+            "name": "淘宝闪购-点外卖更优惠",
+            "developer": "Shanghai Rajax Information Technology Co., Ltd.",
+            "genre": "Food & Drink",
+            "release_date": "2012-03-29",
+            "rating_count": 12214533,
+            "avg_rating": 4.88,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD-%E7%82%B9%E5%A4%96%E5%8D%96%E6%9B%B4%E4%BC%98%E6%83%A0/id507161324"
+          },
+          {
+            "rank": 100,
+            "name": "系统电池分析-手机配置查询·电池健康分析",
+            "developer": "Zhangsan Software Co., Ltd., Enshi Prefecture, Hubei Province",
+            "genre": "Utilities",
+            "release_date": "2025-09-18",
+            "rating_count": 18688,
+            "avg_rating": 4.71,
+            "price": 0.0,
+            "url": "https://apps.apple.com/cn/app/%E7%B3%BB%E7%BB%9F%E7%94%B5%E6%B1%A0%E5%88%86%E6%9E%90-%E6%89%8B%E6%9C%BA%E9%85%8D%E7%BD%AE%E6%9F%A5%E8%AF%A2-%E7%94%B5%E6%B1%A0%E5%81%A5%E5%BA%B7%E5%88%86%E6%9E%90/id6752317272"
+          }
+        ]
+      },
+      "grossing": {
+        "updated": {
+          "label": "2026-12-15T06:35:05-07:00"
+        },
+        "rows": [
+          {
+            "rank": 1,
+            "name": "抖音",
+            "developer": "Beijing Douyin Technology Co., Ltd.",
+            "genre": "娱乐",
+            "url": "https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3/id1142110895?uo=2"
+          },
+          {
+            "rank": 2,
+            "name": "王者荣耀",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80/id989673964?uo=2"
+          },
+          {
+            "rank": 3,
+            "name": "微信",
+            "developer": "WeChat",
+            "genre": "社交",
+            "url": "https://apps.apple.com/cn/app/%E5%BE%AE%E4%BF%A1/id414478124?uo=2"
+          },
+          {
+            "rank": 4,
+            "name": "腾讯视频-《雪中悍刀行》独播",
+            "developer": "Tencent Technology (Shenzhen) Company Limited",
+            "genre": "娱乐",
+            "url": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91-%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C-%E7%8B%AC%E6%92%AD/id458318329?uo=2"
+          },
+          {
+            "rank": 5,
+            "name": "剪映 - 抖音官方AI创作神器",
+            "developer": "深圳市脸萌科技有限公司",
+            "genre": "摄影与录像",
+            "url": "https://apps.apple.com/cn/app/%E5%89%AA%E6%98%A0-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9ai%E5%88%9B%E4%BD%9C%E7%A5%9E%E5%99%A8/id1458072671?uo=2"
+          },
+          {
+            "rank": 6,
+            "name": "QQ音乐 - 听我想听",
+            "developer": "Tencent Technology (Shenzhen) Company Limited",
+            "genre": "音乐",
+            "url": "https://apps.apple.com/cn/app/qq%E9%9F%B3%E4%B9%90-%E5%90%AC%E6%88%91%E6%83%B3%E5%90%AC/id414603431?uo=2"
+          },
+          {
+            "rank": 7,
+            "name": "支付宝-你的AI生活伙伴",
+            "developer": "Alipay (Hangzhou) Technology Co., Ltd.",
+            "genre": "生活",
+            "url": "https://apps.apple.com/cn/app/%E6%94%AF%E4%BB%98%E5%AE%9D-%E4%BD%A0%E7%9A%84ai%E7%94%9F%E6%B4%BB%E4%BC%99%E4%BC%B4/id333206289?uo=2"
+          },
+          {
+            "rank": 8,
+            "name": "爱奇艺-《两京十五日》成毅领衔全网独播",
+            "developer": "iQiYi",
+            "genre": "娱乐",
+            "url": "https://apps.apple.com/cn/app/%E7%88%B1%E5%A5%87%E8%89%BA-%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5-%E6%88%90%E6%AF%85%E9%A2%86%E8%A1%94%E5%85%A8%E7%BD%91%E7%8B%AC%E6%92%AD/id393765873?uo=2"
+          },
+          {
+            "rank": 9,
+            "name": "金铲铲之战",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E9%87%91%E9%93%B2%E9%93%B2%E4%B9%8B%E6%88%98/id1478101301?uo=2"
+          },
+          {
+            "rank": 10,
+            "name": "网易云音乐-数亿音乐畅听",
+            "developer": "杭州网易云音乐科技有限公司",
+            "genre": "音乐",
+            "url": "https://apps.apple.com/cn/app/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90-%E6%95%B0%E4%BA%BF%E9%9F%B3%E4%B9%90%E7%95%85%E5%90%AC/id590338362?uo=2"
+          },
+          {
+            "rank": 11,
+            "name": "酷狗音乐 - 就是歌多",
+            "developer": "Guangzhou KuGou Technology CO. , LTD",
+            "genre": "音乐",
+            "url": "https://apps.apple.com/cn/app/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90-%E5%B0%B1%E6%98%AF%E6%AD%8C%E5%A4%9A/id472208016?uo=2"
+          },
+          {
+            "rank": 12,
+            "name": "BOSS直聘-招聘求职找工作招人",
+            "developer": "北京华品博睿网络技术有限公司",
+            "genre": "商务",
+            "url": "https://apps.apple.com/cn/app/boss%E7%9B%B4%E8%81%98-%E6%8B%9B%E8%81%98%E6%B1%82%E8%81%8C%E6%89%BE%E5%B7%A5%E4%BD%9C%E6%8B%9B%E4%BA%BA/id887314963?uo=2"
+          },
+          {
+            "rank": 13,
+            "name": "三角洲行动",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E4%B8%89%E8%A7%92%E6%B4%B2%E8%A1%8C%E5%8A%A8/id1642894547?uo=2"
+          },
+          {
+            "rank": 14,
+            "name": "汽水音乐 - 随时听好歌",
+            "developer": "Beijing Douyin Technology Co., Ltd.",
+            "genre": "音乐",
+            "url": "https://apps.apple.com/cn/app/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90-%E9%9A%8F%E6%97%B6%E5%90%AC%E5%A5%BD%E6%AD%8C/id1605585211?uo=2"
+          },
+          {
+            "rank": 15,
+            "name": "百度网盘",
+            "developer": "Beijing Duyou Science and Technology Co.,Ltd.",
+            "genre": "效率",
+            "url": "https://apps.apple.com/cn/app/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98/id547166701?uo=2"
+          },
+          {
+            "rank": 16,
+            "name": "无畏契约：源能行动",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E6%97%A0%E7%95%8F%E5%A5%91%E7%BA%A6-%E6%BA%90%E8%83%BD%E8%A1%8C%E5%8A%A8/id6535673811?uo=2"
+          },
+          {
+            "rank": 17,
+            "name": "和平精英",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1/id1321803705?uo=2"
+          },
+          {
+            "rank": 18,
+            "name": "醒图 - 全能修图神器",
+            "developer": "深圳市脸萌科技有限公司",
+            "genre": "摄影与录像",
+            "url": "https://apps.apple.com/cn/app/%E9%86%92%E5%9B%BE-%E5%85%A8%E8%83%BD%E4%BF%AE%E5%9B%BE%E7%A5%9E%E5%99%A8/id1500526240?uo=2"
+          },
+          {
+            "rank": 19,
+            "name": "哔哩哔哩-弹幕番剧直播高清视频",
+            "developer": "bilibili",
+            "genre": "娱乐",
+            "url": "https://apps.apple.com/cn/app/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9-%E5%BC%B9%E5%B9%95%E7%95%AA%E5%89%A7%E7%9B%B4%E6%92%AD%E9%AB%98%E6%B8%85%E8%A7%86%E9%A2%91/id736536022?uo=2"
+          },
+          {
+            "rank": 20,
+            "name": "开心消消乐",
+            "developer": "乐元素",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E5%BC%80%E5%BF%83%E6%B6%88%E6%B6%88%E4%B9%90/id791532221?uo=2"
+          },
+          {
+            "rank": 21,
+            "name": "无尽冬日",
+            "developer": "Shanghai Qingdi Technology Company Limited",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E6%97%A0%E5%B0%BD%E5%86%AC%E6%97%A5/id6478492012?uo=2"
+          },
+          {
+            "rank": 22,
+            "name": "优酷视频-《无声的回响》独播",
+            "developer": "Youku.com Inc.",
+            "genre": "娱乐",
+            "url": "https://apps.apple.com/cn/app/%E4%BC%98%E9%85%B7%E8%A7%86%E9%A2%91-%E6%97%A0%E5%A3%B0%E7%9A%84%E5%9B%9E%E5%93%8D-%E7%8B%AC%E6%92%AD/id336141475?uo=2"
+          },
+          {
+            "rank": 23,
+            "name": "幻唐志：逍遥外传",
+            "developer": "Guangzhou Duoyi Network Co., Ltd.",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E5%B9%BB%E5%94%90%E5%BF%97-%E9%80%8D%E9%81%A5%E5%A4%96%E4%BC%A0/id1282917929?uo=2"
+          },
+          {
+            "rank": 24,
+            "name": "美图秀秀:视频/图片/Live人像精修工具",
+            "developer": "Meitu Technology Co., Ltd.",
+            "genre": "摄影与录像",
+            "url": "https://apps.apple.com/cn/app/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80-%E8%A7%86%E9%A2%91-%E5%9B%BE%E7%89%87-live%E4%BA%BA%E5%83%8F%E7%B2%BE%E4%BF%AE%E5%B7%A5%E5%85%B7/id416048305?uo=2"
+          },
+          {
+            "rank": 25,
+            "name": "梦幻西游",
+            "developer": "网易移动游戏",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E6%A2%A6%E5%B9%BB%E8%A5%BF%E6%B8%B8/id940547441?uo=2"
+          },
+          {
+            "rank": 26,
+            "name": "夸克-AI旗舰应用",
+            "developer": "广州市动悦信息技术有限公司",
+            "genre": "工具",
+            "url": "https://apps.apple.com/cn/app/%E5%A4%B8%E5%85%8B-ai%E6%97%97%E8%88%B0%E5%BA%94%E7%94%A8/id1160172628?uo=2"
+          },
+          {
+            "rank": 27,
+            "name": "快手",
+            "developer": "Beijing Kwai Technology Co., Ltd.",
+            "genre": "娱乐",
+            "url": "https://apps.apple.com/cn/app/%E5%BF%AB%E6%89%8B/id440948110?uo=2"
+          },
+          {
+            "rank": 28,
+            "name": "FC足球世界-Next",
+            "developer": "Tencent Mobile Games",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/fc%E8%B6%B3%E7%90%83%E4%B8%96%E7%95%8C-next/id1305599559?uo=2"
+          },
+          {
+            "rank": 29,
+            "name": "豆包 - 生活工作 AI 助手",
+            "developer": "Beijing Chuntian Zhiyun Technology Co., Ltd.",
+            "genre": "效率",
+            "url": "https://apps.apple.com/cn/app/%E8%B1%86%E5%8C%85-%E7%94%9F%E6%B4%BB%E5%B7%A5%E4%BD%9C-ai-%E5%8A%A9%E6%89%8B/id6459478672?uo=2"
+          },
+          {
+            "rank": 30,
+            "name": "火影忍者",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85/id955396648?uo=2"
+          },
+          {
+            "rank": 31,
+            "name": "捕鱼大作战-街机打鱼游戏王者",
+            "developer": "Tuyoo Online HK Limited",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E6%8D%95%E9%B1%BC%E5%A4%A7%E4%BD%9C%E6%88%98-%E8%A1%97%E6%9C%BA%E6%89%93%E9%B1%BC%E6%B8%B8%E6%88%8F%E7%8E%8B%E8%80%85/id1525863146?uo=2"
+          },
+          {
+            "rank": 32,
+            "name": "三国杀",
+            "developer": "杭州游卡网络技术有限公司",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E4%B8%89%E5%9B%BD%E6%9D%80/id407413403?uo=2"
+          },
+          {
+            "rank": 33,
+            "name": "穿越火线-枪战王者",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E7%A9%BF%E8%B6%8A%E7%81%AB%E7%BA%BF-%E6%9E%AA%E6%88%98%E7%8E%8B%E8%80%85/id1042545880?uo=2"
+          },
+          {
+            "rank": 34,
+            "name": "多邻国Duolingo英语日语法语",
+            "developer": "Duolingo",
+            "genre": "教育",
+            "url": "https://apps.apple.com/cn/app/%E5%A4%9A%E9%82%BB%E5%9B%BDduolingo%E8%8B%B1%E8%AF%AD%E6%97%A5%E8%AF%AD%E6%B3%95%E8%AF%AD/id570060128?uo=2"
+          },
+          {
+            "rank": 35,
+            "name": "芒果TV",
+            "developer": "快乐阳光",
+            "genre": "娱乐",
+            "url": "https://apps.apple.com/cn/app/%E8%8A%92%E6%9E%9Ctv/id629774477?uo=2"
+          },
+          {
+            "rank": 36,
+            "name": "他趣-主动就有故事",
+            "developer": "Hubei Haibao Taqu Entertainment Technology Co., Ltd",
+            "genre": "社交",
+            "url": "https://apps.apple.com/cn/app/%E4%BB%96%E8%B6%A3-%E4%B8%BB%E5%8A%A8%E5%B0%B1%E6%9C%89%E6%95%85%E4%BA%8B/id539988420?uo=2"
+          },
+          {
+            "rank": 37,
+            "name": "小红书 - 你的生活兴趣社区",
+            "developer": "Xingin",
+            "genre": "社交",
+            "url": "https://apps.apple.com/cn/app/%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E4%BD%A0%E7%9A%84%E7%94%9F%E6%B4%BB%E5%85%B4%E8%B6%A3%E7%A4%BE%E5%8C%BA/id741292507?uo=2"
+          },
+          {
+            "rank": 38,
+            "name": "喜马拉雅「听书社区」电台有声小说相声评书",
+            "developer": "Xi Da (Shanghai) Network Technology Co., Ltd.",
+            "genre": "图书",
+            "url": "https://apps.apple.com/cn/app/%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85-%E5%90%AC%E4%B9%A6%E7%A4%BE%E5%8C%BA-%E7%94%B5%E5%8F%B0%E6%9C%89%E5%A3%B0%E5%B0%8F%E8%AF%B4%E7%9B%B8%E5%A3%B0%E8%AF%84%E4%B9%A6/id876336838?uo=2"
+          },
+          {
+            "rank": 39,
+            "name": "UC浏览器-随心搜·畅快看",
+            "developer": "UCWeb Mobile Private Limited",
+            "genre": "工具",
+            "url": "https://apps.apple.com/cn/app/uc%E6%B5%8F%E8%A7%88%E5%99%A8-%E9%9A%8F%E5%BF%83%E6%90%9C-%E7%95%85%E5%BF%AB%E7%9C%8B/id586871187?uo=2"
+          },
+          {
+            "rank": 40,
+            "name": "QQ",
+            "developer": "Tencent Technology (Shenzhen) Company Limited",
+            "genre": "社交",
+            "url": "https://apps.apple.com/cn/app/qq/id444934666?uo=2"
+          },
+          {
+            "rank": 41,
+            "name": "时尚百货城",
+            "developer": "深圳市爱的番茄科技有限公司",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E6%97%B6%E5%B0%9A%E7%99%BE%E8%B4%A7%E5%9F%8E/id6752632961?uo=2"
+          },
+          {
+            "rank": 42,
+            "name": "腾讯欢乐斗地主",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E6%AC%A2%E4%B9%90%E6%96%97%E5%9C%B0%E4%B8%BB/id446324234?uo=2"
+          },
+          {
+            "rank": 43,
+            "name": "向僵尸开炮-尸潮来袭",
+            "developer": "Hainan Shengchang Network Technology Co., Ltd.",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E5%90%91%E5%83%B5%E5%B0%B8%E5%BC%80%E7%82%AE-%E5%B0%B8%E6%BD%AE%E6%9D%A5%E8%A2%AD/id6474293468?uo=2"
+          },
+          {
+            "rank": 44,
+            "name": "扫描全能王-手机扫描仪 & PDF图片转文字",
+            "developer": "INTSIG Information Co., Ltd",
+            "genre": "效率",
+            "url": "https://apps.apple.com/cn/app/%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B-%E6%89%8B%E6%9C%BA%E6%89%AB%E6%8F%8F%E4%BB%AA-pdf%E5%9B%BE%E7%89%87%E8%BD%AC%E6%96%87%E5%AD%97/id388627783?uo=2"
+          },
+          {
+            "rank": 45,
+            "name": "UPICK : Global Fandom Platform",
+            "developer": "AHEAD Korea",
+            "genre": "娱乐",
+            "url": "https://apps.apple.com/cn/app/upick-global-fandom-platform/id6443780271?uo=2"
+          },
+          {
+            "rank": 46,
+            "name": "指尖四川麻将",
+            "developer": "Shenzhen Zen-Game Technology CO.,LTD",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E6%8C%87%E5%B0%96%E5%9B%9B%E5%B7%9D%E9%BA%BB%E5%B0%86/id891616303?uo=2"
+          },
+          {
+            "rank": 47,
+            "name": "捕鱼大咖-畅爽3D街机捕鱼游戏",
+            "developer": "游酷盛世科技(北京)有限公司",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E6%8D%95%E9%B1%BC%E5%A4%A7%E5%92%96-%E7%95%85%E7%88%BD3d%E8%A1%97%E6%9C%BA%E6%8D%95%E9%B1%BC%E6%B8%B8%E6%88%8F/id1561105019?uo=2"
+          },
+          {
+            "rank": 48,
+            "name": "知乎",
+            "developer": "Beijing Zhizhetianxia Technology Co., Ltd.",
+            "genre": "社交",
+            "url": "https://apps.apple.com/cn/app/%E7%9F%A5%E4%B9%8E/id432274380?uo=2"
+          },
+          {
+            "rank": 49,
+            "name": "抖音极速版",
+            "developer": "Beijing Douyin Technology Co., Ltd.",
+            "genre": "娱乐",
+            "url": "https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3%E6%9E%81%E9%80%9F%E7%89%88/id1477031443?uo=2"
+          },
+          {
+            "rank": 50,
+            "name": "多乐够级",
+            "developer": "Beijing Pengqu Technology Co.,Ltd.",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E5%A4%9A%E4%B9%90%E5%A4%9F%E7%BA%A7/id820847275?uo=2"
+          },
+          {
+            "rank": 51,
+            "name": "白银之城",
+            "developer": "乐元素游戏",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E/id6758292180?uo=2"
+          },
+          {
+            "rank": 52,
+            "name": "蛋仔派对",
+            "developer": "网易移动游戏",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E8%9B%8B%E4%BB%94%E6%B4%BE%E5%AF%B9/id1544884479?uo=2"
+          },
+          {
+            "rank": 53,
+            "name": "WPS Office - 智能AI办公助手",
+            "developer": "金山办公软件",
+            "genre": "效率",
+            "url": "https://apps.apple.com/cn/app/wps-office-%E6%99%BA%E8%83%BDai%E5%8A%9E%E5%85%AC%E5%8A%A9%E6%89%8B/id599852710?uo=2"
+          },
+          {
+            "rank": 54,
+            "name": "红果短剧 - 好内容多品类随心看",
+            "developer": "Beijing Bimo Liuxiang Technology Co., Ltd.",
+            "genre": "娱乐",
+            "url": "https://apps.apple.com/cn/app/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7-%E5%A5%BD%E5%86%85%E5%AE%B9%E5%A4%9A%E5%93%81%E7%B1%BB%E9%9A%8F%E5%BF%83%E7%9C%8B/id6451407032?uo=2"
+          },
+          {
+            "rank": 55,
+            "name": "原神",
+            "developer": "miHoYo Games",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E5%8E%9F%E7%A5%9E/id1467190251?uo=2"
+          },
+          {
+            "rank": 56,
+            "name": "地下城与勇士：起源",
+            "developer": "Tencent Mobile Games",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E5%9C%B0%E4%B8%8B%E5%9F%8E%E4%B8%8E%E5%8B%87%E5%A3%AB-%E8%B5%B7%E6%BA%90/id1529851592?uo=2"
+          },
+          {
+            "rank": 57,
+            "name": "英雄联盟手游",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F%E6%89%8B%E6%B8%B8/id1455054000?uo=2"
+          },
+          {
+            "rank": 58,
+            "name": "Soul-年轻人的社交元宇宙",
+            "developer": "Shanghai Soul Gate Technology Limited Corporation",
+            "genre": "社交",
+            "url": "https://apps.apple.com/cn/app/soul-%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E7%A4%BE%E4%BA%A4%E5%85%83%E5%AE%87%E5%AE%99/id1032287195?uo=2"
+          },
+          {
+            "rank": 59,
+            "name": "鱼乐达人-王者捕鱼电玩街机打鱼游戏",
+            "developer": "CoolPlus Software (HongKong) Limited",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E9%B1%BC%E4%B9%90%E8%BE%BE%E4%BA%BA-%E7%8E%8B%E8%80%85%E6%8D%95%E9%B1%BC%E7%94%B5%E7%8E%A9%E8%A1%97%E6%9C%BA%E6%89%93%E9%B1%BC%E6%B8%B8%E6%88%8F/id1665337957?uo=2"
+          },
+          {
+            "rank": 60,
+            "name": "三国志·战略版",
+            "developer": "Lingxi Games Inc.",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E4%B8%89%E5%9B%BD%E5%BF%97-%E6%88%98%E7%95%A5%E7%89%88/id1474572440?uo=2"
+          },
+          {
+            "rank": 61,
+            "name": "即梦AI - 抖音旗下AI图片和视频工具",
+            "developer": "深圳市脸萌科技有限公司",
+            "genre": "摄影与录像",
+            "url": "https://apps.apple.com/cn/app/%E5%8D%B3%E6%A2%A6ai-%E6%8A%96%E9%9F%B3%E6%97%97%E4%B8%8Bai%E5%9B%BE%E7%89%87%E5%92%8C%E8%A7%86%E9%A2%91%E5%B7%A5%E5%85%B7/id6503676563?uo=2"
+          },
+          {
+            "rank": 62,
+            "name": "部落冲突（Clash of Clans）",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E9%83%A8%E8%90%BD%E5%86%B2%E7%AA%81-clash-of-clans/id1595603316?uo=2"
+          },
+          {
+            "rank": 63,
+            "name": "全民K歌-你其实很会唱歌",
+            "developer": "Tencent Technology (Shanghai) Company Limited",
+            "genre": "娱乐",
+            "url": "https://apps.apple.com/cn/app/%E5%85%A8%E6%B0%91k%E6%AD%8C-%E4%BD%A0%E5%85%B6%E5%AE%9E%E5%BE%88%E4%BC%9A%E5%94%B1%E6%AD%8C/id910513149?uo=2"
+          },
+          {
+            "rank": 64,
+            "name": "超自然行动组",
+            "developer": "巨人网络科技有限公司",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E8%B6%85%E8%87%AA%E7%84%B6%E8%A1%8C%E5%8A%A8%E7%BB%84/id6544797261?uo=2"
+          },
+          {
+            "rank": 65,
+            "name": "王者万象棋",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E7%8E%8B%E8%80%85%E4%B8%87%E8%B1%A1%E6%A3%8B/id1614798032?uo=2"
+          },
+          {
+            "rank": 66,
+            "name": "星布谷地",
+            "developer": "miHoYo Games",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0/id6776623426?uo=2"
+          },
+          {
+            "rank": 67,
+            "name": "向末日开炮",
+            "developer": "Dod Joy Co., Ltd.",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E5%90%91%E6%9C%AB%E6%97%A5%E5%BC%80%E7%82%AE/id6748045272?uo=2"
+          },
+          {
+            "rank": 68,
+            "name": "我的花园世界",
+            "developer": "厦门麟贝互娱科技有限公司",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E6%88%91%E7%9A%84%E8%8A%B1%E5%9B%AD%E4%B8%96%E7%95%8C/id6746321359?uo=2"
+          },
+          {
+            "rank": 69,
+            "name": "率土之滨",
+            "developer": "网易移动游戏",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E7%8E%87%E5%9C%9F%E4%B9%8B%E6%BB%A8/id909211092?uo=2"
+          },
+          {
+            "rank": 70,
+            "name": "第五人格",
+            "developer": "网易移动游戏",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E7%AC%AC%E4%BA%94%E4%BA%BA%E6%A0%BC/id1330863325?uo=2"
+          },
+          {
+            "rank": 71,
+            "name": "疯狂水世界",
+            "developer": "益世界网络科技(上海)有限公司",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E7%96%AF%E7%8B%82%E6%B0%B4%E4%B8%96%E7%95%8C/id6757172630?uo=2"
+          },
+          {
+            "rank": 72,
+            "name": "奔奔王国",
+            "developer": "Fuzhou Dian Dian Song He Technology Co., Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E5%A5%94%E5%A5%94%E7%8E%8B%E5%9B%BD/id6748527570?uo=2"
+          },
+          {
+            "rank": 73,
+            "name": "途游斗地主（比赛版）",
+            "developer": "Tuyoo Online HK Limited",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E9%80%94%E6%B8%B8%E6%96%97%E5%9C%B0%E4%B8%BB-%E6%AF%94%E8%B5%9B%E7%89%88/id1501314785?uo=2"
+          },
+          {
+            "rank": 74,
+            "name": "微博",
+            "developer": "SINA Corporation",
+            "genre": "社交",
+            "url": "https://apps.apple.com/cn/app/%E5%BE%AE%E5%8D%9A/id350962117?uo=2"
+          },
+          {
+            "rank": 75,
+            "name": "以闪亮之名",
+            "developer": "祖龙游戏",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E4%BB%A5%E9%97%AA%E4%BA%AE%E4%B9%8B%E5%90%8D/id1552333447?uo=2"
+          },
+          {
+            "rank": 76,
+            "name": "QQ炫舞",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/qq%E7%82%AB%E8%88%9E/id1219233424?uo=2"
+          },
+          {
+            "rank": 77,
+            "name": "镇魂街王者归来",
+            "developer": "上海游碧曜网络科技有限公司",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E9%95%87%E9%AD%82%E8%A1%97%E7%8E%8B%E8%80%85%E5%BD%92%E6%9D%A5/id6805339748?uo=2"
+          },
+          {
+            "rank": 78,
+            "name": "米家",
+            "developer": "Beijing Xiaomi Co., Ltd",
+            "genre": "生活",
+            "url": "https://apps.apple.com/cn/app/%E7%B1%B3%E5%AE%B6/id957323480?uo=2"
+          },
+          {
+            "rank": 79,
+            "name": "梦幻花园 - Gardenscapes",
+            "developer": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E6%A2%A6%E5%B9%BB%E8%8A%B1%E5%9B%AD-gardenscapes/id1570403558?uo=2"
+          },
+          {
+            "rank": 80,
+            "name": "咪咕视频-上咪咕看NBA",
+            "developer": "咪咕视讯科技有限公司",
+            "genre": "娱乐",
+            "url": "https://apps.apple.com/cn/app/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91-%E4%B8%8A%E5%92%AA%E5%92%95%E7%9C%8Bnba/id787130974?uo=2"
+          },
+          {
+            "rank": 81,
+            "name": "迅雷-高速传输,网盘,4K原画",
+            "developer": "深圳市迅雷网络技术有限公司",
+            "genre": "效率",
+            "url": "https://apps.apple.com/cn/app/%E8%BF%85%E9%9B%B7-%E9%AB%98%E9%80%9F%E4%BC%A0%E8%BE%93-%E7%BD%91%E7%9B%98-4k%E5%8E%9F%E7%94%BB/id1503466530?uo=2"
+          },
+          {
+            "rank": 82,
+            "name": "三国：谋定天下",
+            "developer": "Shanghai Hode Information Technology Co.,Ltd.",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E4%B8%89%E5%9B%BD-%E8%B0%8B%E5%AE%9A%E5%A4%A9%E4%B8%8B/id6466232155?uo=2"
+          },
+          {
+            "rank": 83,
+            "name": "竞技联盟德州扑克",
+            "developer": "Sohoo Limited",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E7%AB%9E%E6%8A%80%E8%81%94%E7%9B%9F%E5%BE%B7%E5%B7%9E%E6%89%91%E5%85%8B/id1450136725?uo=2"
+          },
+          {
+            "rank": 84,
+            "name": "番茄小说 - 热门漫剧全本小说电子书阅读器",
+            "developer": "Beijing Zhending Technology Co., Ltd.",
+            "genre": "图书",
+            "url": "https://apps.apple.com/cn/app/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4-%E7%83%AD%E9%97%A8%E6%BC%AB%E5%89%A7%E5%85%A8%E6%9C%AC%E5%B0%8F%E8%AF%B4%E7%94%B5%E5%AD%90%E4%B9%A6%E9%98%85%E8%AF%BB%E5%99%A8/id1468454200?uo=2"
+          },
+          {
+            "rank": 85,
+            "name": "王者营地",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "工具",
+            "url": "https://apps.apple.com/cn/app/%E7%8E%8B%E8%80%85%E8%90%A5%E5%9C%B0/id1102305688?uo=2"
+          },
+          {
+            "rank": 86,
+            "name": "最佳球会-重塑经典版本",
+            "developer": "Gala Sports Technology Limited",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E6%9C%80%E4%BD%B3%E7%90%83%E4%BC%9A-%E9%87%8D%E5%A1%91%E7%BB%8F%E5%85%B8%E7%89%88%E6%9C%AC/id1532699610?uo=2"
+          },
+          {
+            "rank": 87,
+            "name": "途游休闲捕鱼-百万倍街机王者大作战",
+            "developer": "TYSG Games",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E9%80%94%E6%B8%B8%E4%BC%91%E9%97%B2%E6%8D%95%E9%B1%BC-%E7%99%BE%E4%B8%87%E5%80%8D%E8%A1%97%E6%9C%BA%E7%8E%8B%E8%80%85%E5%A4%A7%E4%BD%9C%E6%88%98/id1570790378?uo=2"
+          },
+          {
+            "rank": 88,
+            "name": "腾讯先锋-腾讯官方云游戏",
+            "developer": "Tencent Technology (Shanghai) Company Limited",
+            "genre": "娱乐",
+            "url": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E5%85%88%E9%94%8B-%E8%85%BE%E8%AE%AF%E5%AE%98%E6%96%B9%E4%BA%91%E6%B8%B8%E6%88%8F/id1511854315?uo=2"
+          },
+          {
+            "rank": 89,
+            "name": "三国：冰河时代",
+            "developer": "EVISTA PTE. LTD.",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E4%B8%89%E5%9B%BD-%E5%86%B0%E6%B2%B3%E6%97%B6%E4%BB%A3/id6503432459?uo=2"
+          },
+          {
+            "rank": 90,
+            "name": "Wink - 视频&Live超清美颜",
+            "developer": "Meitu Technology Co., Ltd.",
+            "genre": "摄影与录像",
+            "url": "https://apps.apple.com/cn/app/wink-%E8%A7%86%E9%A2%91-live%E8%B6%85%E6%B8%85%E7%BE%8E%E9%A2%9C/id1594288016?uo=2"
+          },
+          {
+            "rank": 91,
+            "name": "实况足球",
+            "developer": "网易移动游戏",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E5%AE%9E%E5%86%B5%E8%B6%B3%E7%90%83/id1347776121?uo=2"
+          },
+          {
+            "rank": 92,
+            "name": "雷速体育-足球篮球体育赛事直播",
+            "developer": "雷速体育",
+            "genre": "体育",
+            "url": "https://apps.apple.com/cn/app/%E9%9B%B7%E9%80%9F%E4%BD%93%E8%82%B2-%E8%B6%B3%E7%90%83%E7%AF%AE%E7%90%83%E4%BD%93%E8%82%B2%E8%B5%9B%E4%BA%8B%E7%9B%B4%E6%92%AD/id1093423753?uo=2"
+          },
+          {
+            "rank": 93,
+            "name": "微信读书",
+            "developer": "Tencent Technology (Shenzhen) Company Limited",
+            "genre": "图书",
+            "url": "https://apps.apple.com/cn/app/%E5%BE%AE%E4%BF%A1%E8%AF%BB%E4%B9%A6/id952059546?uo=2"
+          },
+          {
+            "rank": 94,
+            "name": "我在古代有座城",
+            "developer": "安徽盈趣网络科技有限公司",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E6%88%91%E5%9C%A8%E5%8F%A4%E4%BB%A3%E6%9C%89%E5%BA%A7%E5%9F%8E/id6821266319?uo=2"
+          },
+          {
+            "rank": 95,
+            "name": "永远的蔚蓝星球-周杰伦代言",
+            "developer": "Songyue Joy",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E6%B0%B8%E8%BF%9C%E7%9A%84%E8%94%9A%E8%93%9D%E6%98%9F%E7%90%83-%E5%91%A8%E6%9D%B0%E4%BC%A6%E4%BB%A3%E8%A8%80/id6502348074?uo=2"
+          },
+          {
+            "rank": 96,
+            "name": "QQ飞车",
+            "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/qq%E9%A3%9E%E8%BD%A6/id1235504705?uo=2"
+          },
+          {
+            "rank": 97,
+            "name": "乐乐捕鱼-经典高爆真人打鱼游戏",
+            "developer": "CoolPlus Software (HongKong) Limited",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/%E4%B9%90%E4%B9%90%E6%8D%95%E9%B1%BC-%E7%BB%8F%E5%85%B8%E9%AB%98%E7%88%86%E7%9C%9F%E4%BA%BA%E6%89%93%E9%B1%BC%E6%B8%B8%E6%88%8F/id1489278985?uo=2"
+          },
+          {
+            "rank": 98,
+            "name": "Kimi",
+            "developer": "Moonshot AI",
+            "genre": "效率",
+            "url": "https://apps.apple.com/cn/app/kimi/id6474233312?uo=2"
+          },
+          {
+            "rank": 99,
+            "name": "JJ斗地主-专业棋牌合集",
+            "developer": "JJWorld(Beijing) Network Technology Company Limited",
+            "genre": "游戏",
+            "url": "https://apps.apple.com/cn/app/jj%E6%96%97%E5%9C%B0%E4%B8%BB-%E4%B8%93%E4%B8%9A%E6%A3%8B%E7%89%8C%E5%90%88%E9%9B%86/id472885640?uo=2"
+          },
+          {
+            "rank": 100,
+            "name": "起点读书-看小说听书的阅读神器",
+            "developer": "起点中文网",
+            "genre": "图书",
+            "url": "https://apps.apple.com/cn/app/%E8%B5%B7%E7%82%B9%E8%AF%BB%E4%B9%A6-%E7%9C%8B%E5%B0%8F%E8%AF%B4%E5%90%AC%E4%B9%A6%E7%9A%84%E9%98%85%E8%AF%BB%E7%A5%9E%E5%99%A8/id534174796?uo=2"
+          }
+        ]
+      }
+    }
+  },
+  "xiaomi": [
+    {
+      "rank": 1,
+      "name": "王者荣耀",
+      "genre": "网游RPG",
+      "package": "com.tencent.tmgp.sgame"
+    },
+    {
+      "rank": 2,
+      "name": "夸克-AI旗舰应用",
+      "genre": "实用工具",
+      "package": "com.quark.browser"
+    },
+    {
+      "rank": 3,
+      "name": "抖音",
+      "genre": "影音视听",
+      "package": "com.ss.android.ugc.aweme"
+    },
+    {
+      "rank": 4,
+      "name": "钉钉-AI时代的工作方式",
+      "genre": "效率办公",
+      "package": "com.alibaba.android.rimet"
+    },
+    {
+      "rank": 5,
+      "name": "作业帮-原题精讲",
+      "genre": "学习教育",
+      "package": "com.baidu.homework"
+    },
+    {
+      "rank": 6,
+      "name": "QQ",
+      "genre": "聊天社交",
+      "package": "com.tencent.mobileqq"
+    },
+    {
+      "rank": 7,
+      "name": "快对AI-学习助手",
+      "genre": "实用工具",
+      "package": "com.kuaiduizuoye.scan"
+    },
+    {
+      "rank": 8,
+      "name": "UC浏览器-随心搜·免费看",
+      "genre": "实用工具",
+      "package": "com.UCMobile"
+    },
+    {
+      "rank": 9,
+      "name": "快手",
+      "genre": "影音视听",
+      "package": "com.smile.gifmaker"
+    },
+    {
+      "rank": 10,
+      "name": "拼多多",
+      "genre": "时尚购物",
+      "package": "com.xunmeng.pinduoduo"
+    },
+    {
+      "rank": 11,
+      "name": "快手极速版",
+      "genre": "影音视听",
+      "package": "com.kuaishou.nebula"
+    },
+    {
+      "rank": 12,
+      "name": "哔哩哔哩-弹幕番剧直播高清视频",
+      "genre": "影音视听",
+      "package": "tv.danmaku.bili"
+    },
+    {
+      "rank": 13,
+      "name": "京东",
+      "genre": "时尚购物",
+      "package": "com.jingdong.app.mall"
+    },
+    {
+      "rank": 14,
+      "name": "腾讯会议",
+      "genre": "效率办公",
+      "package": "com.tencent.wemeet.app"
+    },
+    {
+      "rank": 15,
+      "name": "小红书",
+      "genre": "聊天社交",
+      "package": "com.xingin.xhs"
+    },
+    {
+      "rank": 16,
+      "name": "虎牙直播-热门游戏赛事直播",
+      "genre": "影音视听",
+      "package": "com.duowan.kiwi"
+    },
+    {
+      "rank": 17,
+      "name": "地铁跑酷-时光十三载热爱一直在",
+      "genre": "跑酷闯关",
+      "package": "com.kiloo.subwaysurf"
+    },
+    {
+      "rank": 18,
+      "name": "QQ浏览器",
+      "genre": "实用工具",
+      "package": "com.tencent.mtt"
+    },
+    {
+      "rank": 19,
+      "name": "迅雷",
+      "genre": "实用工具",
+      "package": "com.xunlei.downloadprovider"
+    },
+    {
+      "rank": 20,
+      "name": "知乎",
+      "genre": "聊天社交",
+      "package": "com.zhihu.android"
+    },
+    {
+      "rank": 21,
+      "name": "抖音极速版",
+      "genre": "摄影摄像",
+      "package": "com.ss.android.ugc.aweme.lite"
+    },
+    {
+      "rank": 22,
+      "name": "淘宝-万能的淘宝",
+      "genre": "时尚购物",
+      "package": "com.taobao.taobao"
+    },
+    {
+      "rank": 23,
+      "name": "和平精英：雪战冬日版本上线",
+      "genre": "动作枪战",
+      "package": "com.tencent.tmgp.pubgmhd"
+    },
+    {
+      "rank": 24,
+      "name": "美图秀秀-视频/图片人像精修工具",
+      "genre": "摄影摄像",
+      "package": "com.mt.mtxx.mtxx"
+    },
+    {
+      "rank": 25,
+      "name": "百度-AI智能搜索",
+      "genre": "新闻资讯",
+      "package": "com.baidu.searchbox"
+    },
+    {
+      "rank": 26,
+      "name": "番茄免费小说",
+      "genre": "图书阅读",
+      "package": "com.dragon.read"
+    },
+    {
+      "rank": 27,
+      "name": "剪映",
+      "genre": "摄影摄像",
+      "package": "com.lemon.lv"
+    },
+    {
+      "rank": 28,
+      "name": "微信",
+      "genre": "聊天社交",
+      "package": "com.tencent.mm"
+    },
+    {
+      "rank": 29,
+      "name": "闲鱼-上闲鱼，赚一笔",
+      "genre": "时尚购物",
+      "package": "com.taobao.idlefish"
+    },
+    {
+      "rank": 30,
+      "name": "腾讯视频-《雪中悍刀行》独播",
+      "genre": "影音视听",
+      "package": "com.tencent.qqlive"
+    },
+    {
+      "rank": 31,
+      "name": "微博",
+      "genre": "新闻资讯",
+      "package": "com.sina.weibo"
+    },
+    {
+      "rank": 32,
+      "name": "爱奇艺-《云初令》全网独播",
+      "genre": "影音视听",
+      "package": "com.qiyi.video"
+    },
+    {
+      "rank": 33,
+      "name": "迷你世界",
+      "genre": "休闲创意",
+      "package": "com.minitech.miniworld.TMobile.mi"
+    },
+    {
+      "rank": 34,
+      "name": "美团-问美团，都安排",
+      "genre": "居家生活",
+      "package": "com.sankuai.meituan"
+    },
+    {
+      "rank": 35,
+      "name": "优酷视频-《疾风劲草》全网独播",
+      "genre": "影音视听",
+      "package": "com.youku.phone"
+    },
+    {
+      "rank": 36,
+      "name": "百度网盘",
+      "genre": "效率办公",
+      "package": "com.baidu.netdisk"
+    },
+    {
+      "rank": 37,
+      "name": "QQ音乐",
+      "genre": "影音视听",
+      "package": "com.tencent.qqmusic"
+    },
+    {
+      "rank": 38,
+      "name": "酷狗音乐",
+      "genre": "影音视听",
+      "package": "com.kugou.android"
+    },
+    {
+      "rank": 39,
+      "name": "小猿搜题-32亿题库，作业解析免费",
+      "genre": "学习教育",
+      "package": "com.fenbi.android.solar"
+    },
+    {
+      "rank": 40,
+      "name": "百度极速版-免费看·有钱赚",
+      "genre": "实用工具",
+      "package": "com.baidu.searchbox.lite"
+    },
+    {
+      "rank": 41,
+      "name": "得物-得到美好事物",
+      "genre": "时尚购物",
+      "package": "com.shizhuang.duapp"
+    },
+    {
+      "rank": 42,
+      "name": "西瓜视频",
+      "genre": "影音视听",
+      "package": "com.ss.android.article.video"
+    },
+    {
+      "rank": 43,
+      "name": "咪咕视频-上咪咕看CBA",
+      "genre": "影音视听",
+      "package": "com.cmcc.cmvideo"
+    },
+    {
+      "rank": 44,
+      "name": "醒图",
+      "genre": "摄影摄像",
+      "package": "com.xt.retouch"
+    },
+    {
+      "rank": 45,
+      "name": "Soul",
+      "genre": "聊天社交",
+      "package": "cn.soulapp.android"
+    },
+    {
+      "rank": 46,
+      "name": "淘宝闪购-点外卖更优惠",
+      "genre": "居家生活",
+      "package": "me.ele"
+    },
+    {
+      "rank": 47,
+      "name": "网易云音乐-数亿免费音乐畅听",
+      "genre": "影音视听",
+      "package": "com.netease.cloudmusic"
+    },
+    {
+      "rank": 48,
+      "name": "全民K歌",
+      "genre": "影音视听",
+      "package": "com.tencent.karaoke"
+    },
+    {
+      "rank": 49,
+      "name": "MOMO陌陌",
+      "genre": "聊天社交",
+      "package": "com.immomo.momo"
+    },
+    {
+      "rank": 50,
+      "name": "支付宝",
+      "genre": "居家生活",
+      "package": "com.eg.android.AlipayGphone"
+    },
+    {
+      "rank": 51,
+      "name": "王者营地",
+      "genre": "聊天社交",
+      "package": "com.tencent.gamehelper.smoba"
+    },
+    {
+      "rank": 52,
+      "name": "Edge-微软出品浏览器",
+      "genre": "实用工具",
+      "package": "com.microsoft.emmx"
+    },
+    {
+      "rank": 53,
+      "name": "淘宝特价版",
+      "genre": "时尚购物",
+      "package": "com.taobao.litetao"
+    },
+    {
+      "rank": 54,
+      "name": "快影-快手AI视频剪辑创作工具",
+      "genre": "摄影摄像",
+      "package": "com.kwai.videoeditor"
+    },
+    {
+      "rank": 55,
+      "name": "喜马拉雅-听书听播客看漫剧",
+      "genre": "影音视听",
+      "package": "com.ximalaya.ting.android"
+    },
+    {
+      "rank": 56,
+      "name": "WiFi万能钥匙-安全省流",
+      "genre": "实用工具",
+      "package": "com.snda.wifilocating"
+    },
+    {
+      "rank": 57,
+      "name": "中国移动-全国统一官方服务平台",
+      "genre": "实用工具",
+      "package": "com.greenpoint.android.mc10086.activity"
+    },
+    {
+      "rank": 58,
+      "name": "美团外卖",
+      "genre": "居家生活",
+      "package": "com.sankuai.meituan.takeoutnew"
+    },
+    {
+      "rank": 59,
+      "name": "转转",
+      "genre": "时尚购物",
+      "package": "com.wuba.zhuanzhuan"
+    },
+    {
+      "rank": 60,
+      "name": "航旅纵横-民航官方直销平台",
+      "genre": "旅行交通",
+      "package": "com.umetrip.android.msky.app"
+    },
+    {
+      "rank": 61,
+      "name": "高德地图-高德打车,导航公交地铁",
+      "genre": "旅行交通",
+      "package": "com.autonavi.minimap"
+    },
+    {
+      "rank": 62,
+      "name": "X浏览器-支持油猴脚本",
+      "genre": "实用工具",
+      "package": "com.mmbox.xbrowser.pro"
+    },
+    {
+      "rank": 63,
+      "name": "爱奇艺极速版-《云初令》独播",
+      "genre": "影音视听",
+      "package": "com.qiyi.video.lite"
+    },
+    {
+      "rank": 64,
+      "name": "七猫免费小说",
+      "genre": "图书阅读",
+      "package": "com.kmxs.reader"
+    },
+    {
+      "rank": 65,
+      "name": "百度贴吧",
+      "genre": "聊天社交",
+      "package": "com.baidu.tieba"
+    },
+    {
+      "rank": 66,
+      "name": "一甜相机",
+      "genre": "摄影摄像",
+      "package": "com.kwai.m2u"
+    },
+    {
+      "rank": 67,
+      "name": "今日头条",
+      "genre": "新闻资讯",
+      "package": "com.ss.android.article.news"
+    },
+    {
+      "rank": 68,
+      "name": "粤省事",
+      "genre": "实用工具",
+      "package": "com.digitalgd.dgyss"
+    },
+    {
+      "rank": 69,
+      "name": "学习强国",
+      "genre": "学习教育",
+      "package": "cn.xuexi.android"
+    },
+    {
+      "rank": 70,
+      "name": "作业帮家长版-家长辅导作业神器",
+      "genre": "学习教育",
+      "package": "com.zuoyebang.knowledge"
+    },
+    {
+      "rank": 71,
+      "name": "番茄畅听",
+      "genre": "图书阅读",
+      "package": "com.xs.fm"
+    },
+    {
+      "rank": 72,
+      "name": "英雄联盟手游",
+      "genre": "网游RPG",
+      "package": "com.tencent.lolm"
+    },
+    {
+      "rank": 73,
+      "name": "QQ阅读",
+      "genre": "图书阅读",
+      "package": "com.qq.reader"
+    },
+    {
+      "rank": 74,
+      "name": "唯品会",
+      "genre": "时尚购物",
+      "package": "com.achievo.vipshop"
+    },
+    {
+      "rank": 75,
+      "name": "斗鱼-娱乐游戏直播平台",
+      "genre": "影音视听",
+      "package": "air.tv.douyu.android"
+    },
+    {
+      "rank": 76,
+      "name": "Keep- AI 运动教练",
+      "genre": "体育运动",
+      "package": "com.gotokeep.keep"
+    },
+    {
+      "rank": 77,
+      "name": "作业精灵",
+      "genre": "学习教育",
+      "package": "com.pcncn.jj"
+    },
+    {
+      "rank": 78,
+      "name": "起点读书-看小说漫画读听书神器",
+      "genre": "图书阅读",
+      "package": "com.qidian.QDReader"
+    },
+    {
+      "rank": 79,
+      "name": "探探",
+      "genre": "聊天社交",
+      "package": "com.p1.mobile.putong"
+    },
+    {
+      "rank": 80,
+      "name": "芒果TV",
+      "genre": "影音视听",
+      "package": "com.hunantv.imgo.activity"
+    },
+    {
+      "rank": 81,
+      "name": "百度地图-想出门，先问百度地图",
+      "genre": "旅行交通",
+      "package": "com.baidu.BaiduMap"
+    },
+    {
+      "rank": 82,
+      "name": "58同城-58全能发，有事发58！",
+      "genre": "居家生活",
+      "package": "com.wuba"
+    },
+    {
+      "rank": 83,
+      "name": "大学搜题酱-职业考试助手",
+      "genre": "学习教育",
+      "package": "com.zmzx.college.search"
+    },
+    {
+      "rank": 84,
+      "name": "逃跑吧！少年",
+      "genre": "休闲创意",
+      "package": "com.bairimeng.dmmdzz.mi"
+    },
+    {
+      "rank": 85,
+      "name": "天猫-大牌折上折，下单返2%",
+      "genre": "时尚购物",
+      "package": "com.tmall.wireless"
+    },
+    {
+      "rank": 86,
+      "name": "央视频",
+      "genre": "影音视听",
+      "package": "com.cctv.yangshipin.app.androidp"
+    },
+    {
+      "rank": 87,
+      "name": "阿里巴巴",
+      "genre": "时尚购物",
+      "package": "com.alibaba.wireless"
+    },
+    {
+      "rank": 88,
+      "name": "中国联通",
+      "genre": "实用工具",
+      "package": "com.sinovatech.unicom.ui"
+    },
+    {
+      "rank": 89,
+      "name": "汤姆猫跑酷",
+      "genre": "跑酷闯关",
+      "package": "com.outfit7.talkingtomgoldrun.mi"
+    },
+    {
+      "rank": 90,
+      "name": "轻颜",
+      "genre": "摄影摄像",
+      "package": "com.gorgeous.lite"
+    },
+    {
+      "rank": 91,
+      "name": "穿越火线-枪战王者（火线新生）",
+      "genre": "动作枪战",
+      "package": "com.tencent.tmgp.cf"
+    },
+    {
+      "rank": 92,
+      "name": "作业帮口算-家长检查作业好帮手",
+      "genre": "学习教育",
+      "package": "com.zybang.parent"
+    },
+    {
+      "rank": 93,
+      "name": "点淘-淘宝直播官方APP",
+      "genre": "时尚购物",
+      "package": "com.taobao.live"
+    },
+    {
+      "rank": 94,
+      "name": "肯德基",
+      "genre": "居家生活",
+      "package": "com.yek.android.kfc.activitys"
+    },
+    {
+      "rank": 95,
+      "name": "国家反诈中心",
+      "genre": "实用工具",
+      "package": "com.hicorenational.antifraud"
+    },
+    {
+      "rank": 96,
+      "name": "快看漫画-快看，你的漫画乐园",
+      "genre": "图书阅读",
+      "package": "com.kuaikan.comic"
+    },
+    {
+      "rank": 97,
+      "name": "抖音火山版",
+      "genre": "影音视听",
+      "package": "com.ss.android.ugc.live"
+    },
+    {
+      "rank": 98,
+      "name": "BOSS直聘",
+      "genre": "效率办公",
+      "package": "com.hpbr.bosszhipin"
+    },
+    {
+      "rank": 99,
+      "name": "京东特价版",
+      "genre": "时尚购物",
+      "package": "com.jd.jdlite"
+    },
+    {
+      "rank": 100,
+      "name": "QQ邮箱",
+      "genre": "效率办公",
+      "package": "com.tencent.androidqqmail"
+    }
+  ],
+  "summary": {
+    "us": {
+      "genre_top10": [
+        [
+          "Shopping",
+          20
+        ],
+        [
+          "Entertainment",
+          16
+        ],
+        [
+          "Productivity",
+          13
+        ],
+        [
+          "Finance",
+          8
+        ],
+        [
+          "Social Networking",
+          8
+        ],
+        [
+          "Photo & Video",
+          7
+        ],
+        [
+          "Utilities",
+          5
+        ],
+        [
+          "Lifestyle",
+          5
+        ],
+        [
+          "Travel",
+          4
+        ],
+        [
+          "Food & Drink",
+          3
+        ]
+      ],
+      "year_counts": {
+        "2008": 2,
+        "2009": 5,
+        "2010": 9,
+        "2011": 7,
+        "2012": 11,
+        "2013": 4,
+        "2014": 4,
+        "2015": 2,
+        "2016": 6,
+        "2017": 1,
+        "2018": 1,
+        "2019": 8,
+        "2020": 3,
+        "2021": 2,
+        "2022": 2,
+        "2023": 7,
+        "2024": 6,
+        "2025": 8,
+        "2026": 12
+      },
+      "new_2026": [
+        {
+          "rank": 2,
+          "name": "Muse from Meta",
+          "developer": "Meta Platforms, Inc.",
+          "genre": "Productivity",
+          "release_date": "2026-09-08",
+          "rating_count": 1036213,
+          "avg_rating": 4.84,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/muse-from-meta/id6760173601"
+        },
+        {
+          "rank": 3,
+          "name": "TikTok Pro - Events",
+          "developer": "TikTok Ltd.",
+          "genre": "Entertainment",
+          "release_date": "2026-06-03",
+          "rating_count": 160100,
+          "avg_rating": 4.84,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/tiktok-pro-events/id6741796873"
+        },
+        {
+          "rank": 4,
+          "name": "Trump Accounts: Official App",
+          "developer": "U.S. Department of the Treasury",
+          "genre": "Finance",
+          "release_date": "2026-05-27",
+          "rating_count": 59607,
+          "avg_rating": 4.88,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919"
+        },
+        {
+          "rank": 6,
+          "name": "BlinkDrama - HD Short Dramas",
+          "developer": "Atlas Ventures Culture & Technology Limited",
+          "genre": "Entertainment",
+          "release_date": "2026-05-29",
+          "rating_count": 35505,
+          "avg_rating": 4.8,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043"
+        },
+        {
+          "rank": 15,
+          "name": "Claude Duet by Anthropic",
+          "developer": "Anthropic PBC",
+          "genre": "Productivity",
+          "release_date": "2026-10-26",
+          "rating_count": 559,
+          "avg_rating": 4.13,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000"
+        },
+        {
+          "rank": 34,
+          "name": "Health100",
+          "developer": "Health100 LLC",
+          "genre": "Medical",
+          "release_date": "2026-07-01",
+          "rating_count": 6879,
+          "avg_rating": 3.76,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/health100/id6760536822"
+        },
+        {
+          "rank": 39,
+          "name": "Latent: Focus Timelapse",
+          "developer": "Weaive, Inc.",
+          "genre": "Productivity",
+          "release_date": "2026-10-01",
+          "rating_count": 3135,
+          "avg_rating": 4.93,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/latent-focus-timelapse/id6788947658"
+        },
+        {
+          "rank": 43,
+          "name": "FreeDrama: Watch Short Stories",
+          "developer": "Kuku Technologies Limited",
+          "genre": "Entertainment",
+          "release_date": "2026-06-14",
+          "rating_count": 54388,
+          "avg_rating": 4.75,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/freedrama-watch-short-stories/id6768240254"
+        },
+        {
+          "rank": 45,
+          "name": "VibeShort: AI Short Dramas",
+          "developer": "AGILE QUADRANT MEDIA LIMITED",
+          "genre": "Entertainment",
+          "release_date": "2026-02-25",
+          "rating_count": 59713,
+          "avg_rating": 4.7,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/vibeshort-ai-short-dramas/id6758667154"
+        },
+        {
+          "rank": 63,
+          "name": "Sharespot: Social Journal",
+          "developer": "Romeo Hazel",
+          "genre": "Social Networking",
+          "release_date": "2026-05-17",
+          "rating_count": 2353,
+          "avg_rating": 4.81,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/sharespot-social-journal/id6760799374"
+        },
+        {
+          "rank": 91,
+          "name": "Untraced: Find the Suspect",
+          "developer": "XUAN TUNG NGO",
+          "genre": "Entertainment",
+          "release_date": "2026-10-22",
+          "rating_count": 5801,
+          "avg_rating": 4.66,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484"
+        },
+        {
+          "rank": 100,
+          "name": "Whee - TikTok Chat",
+          "developer": "TikTok Ltd.",
+          "genre": "Social Networking",
+          "release_date": "2026-10-23",
+          "rating_count": 504,
+          "avg_rating": 4.7,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/whee-tiktok-chat/id6484505984"
+        }
+      ],
+      "new_2025_2026": [
+        {
+          "rank": 1,
+          "name": "frenzy - friends only",
+          "developer": "Fire Apps Ltd",
+          "genre": "Utilities",
+          "release_date": "2025-12-12",
+          "rating_count": 21437,
+          "avg_rating": 4.8,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741"
+        },
+        {
+          "rank": 2,
+          "name": "Muse from Meta",
+          "developer": "Meta Platforms, Inc.",
+          "genre": "Productivity",
+          "release_date": "2026-09-08",
+          "rating_count": 1036213,
+          "avg_rating": 4.84,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/muse-from-meta/id6760173601"
+        },
+        {
+          "rank": 3,
+          "name": "TikTok Pro - Events",
+          "developer": "TikTok Ltd.",
+          "genre": "Entertainment",
+          "release_date": "2026-06-03",
+          "rating_count": 160100,
+          "avg_rating": 4.84,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/tiktok-pro-events/id6741796873"
+        },
+        {
+          "rank": 4,
+          "name": "Trump Accounts: Official App",
+          "developer": "U.S. Department of the Treasury",
+          "genre": "Finance",
+          "release_date": "2026-05-27",
+          "rating_count": 59607,
+          "avg_rating": 4.88,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919"
+        },
+        {
+          "rank": 6,
+          "name": "BlinkDrama - HD Short Dramas",
+          "developer": "Atlas Ventures Culture & Technology Limited",
+          "genre": "Entertainment",
+          "release_date": "2026-05-29",
+          "rating_count": 35505,
+          "avg_rating": 4.8,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043"
+        },
+        {
+          "rank": 10,
+          "name": "PineDrama - Short Dramas",
+          "developer": "TikTok Ltd.",
+          "genre": "Entertainment",
+          "release_date": "2025-12-23",
+          "rating_count": 279054,
+          "avg_rating": 4.89,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922"
+        },
+        {
+          "rank": 15,
+          "name": "Claude Duet by Anthropic",
+          "developer": "Anthropic PBC",
+          "genre": "Productivity",
+          "release_date": "2026-10-26",
+          "rating_count": 559,
+          "avg_rating": 4.13,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000"
+        },
+        {
+          "rank": 33,
+          "name": "Tesla Robotaxi",
+          "developer": "Tesla, Inc.",
+          "genre": "Travel",
+          "release_date": "2025-09-03",
+          "rating_count": 21391,
+          "avg_rating": 4.96,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/tesla-robotaxi/id6744257048"
+        },
+        {
+          "rank": 34,
+          "name": "Health100",
+          "developer": "Health100 LLC",
+          "genre": "Medical",
+          "release_date": "2026-07-01",
+          "rating_count": 6879,
+          "avg_rating": 3.76,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/health100/id6760536822"
+        },
+        {
+          "rank": 39,
+          "name": "Latent: Focus Timelapse",
+          "developer": "Weaive, Inc.",
+          "genre": "Productivity",
+          "release_date": "2026-10-01",
+          "rating_count": 3135,
+          "avg_rating": 4.93,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/latent-focus-timelapse/id6788947658"
+        },
+        {
+          "rank": 43,
+          "name": "FreeDrama: Watch Short Stories",
+          "developer": "Kuku Technologies Limited",
+          "genre": "Entertainment",
+          "release_date": "2026-06-14",
+          "rating_count": 54388,
+          "avg_rating": 4.75,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/freedrama-watch-short-stories/id6768240254"
+        },
+        {
+          "rank": 45,
+          "name": "VibeShort: AI Short Dramas",
+          "developer": "AGILE QUADRANT MEDIA LIMITED",
+          "genre": "Entertainment",
+          "release_date": "2026-02-25",
+          "rating_count": 59713,
+          "avg_rating": 4.7,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/vibeshort-ai-short-dramas/id6758667154"
+        },
+        {
+          "rank": 48,
+          "name": "Grok",
+          "developer": "X Corp.",
+          "genre": "Productivity",
+          "release_date": "2025-01-08",
+          "rating_count": 1691884,
+          "avg_rating": 4.87,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/grok/id6670324846"
+        },
+        {
+          "rank": 54,
+          "name": "Rips by Triumph",
+          "developer": "Triumph Arcade",
+          "genre": "Shopping",
+          "release_date": "2025-10-22",
+          "rating_count": 302722,
+          "avg_rating": 4.7,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/rips-by-triumph/id6751921248"
+        },
+        {
+          "rank": 56,
+          "name": "DealSeek: Coupons & Discounts",
+          "developer": "DealSeek LLC",
+          "genre": "Shopping",
+          "release_date": "2025-06-19",
+          "rating_count": 138361,
+          "avg_rating": 4.87,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/dealseek-coupons-discounts/id6745274862"
+        },
+        {
+          "rank": 63,
+          "name": "Sharespot: Social Journal",
+          "developer": "Romeo Hazel",
+          "genre": "Social Networking",
+          "release_date": "2026-05-17",
+          "rating_count": 2353,
+          "avg_rating": 4.81,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/sharespot-social-journal/id6760799374"
+        },
+        {
+          "rank": 70,
+          "name": "Edits: Video Editor",
+          "developer": "Instagram, Inc.",
+          "genre": "Photo & Video",
+          "release_date": "2025-04-22",
+          "rating_count": 114146,
+          "avg_rating": 4.79,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/edits-video-editor/id6738967378"
+        },
+        {
+          "rank": 91,
+          "name": "Untraced: Find the Suspect",
+          "developer": "XUAN TUNG NGO",
+          "genre": "Entertainment",
+          "release_date": "2026-10-22",
+          "rating_count": 5801,
+          "avg_rating": 4.66,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484"
+        },
+        {
+          "rank": 98,
+          "name": "GovAuctions.com - Shop Surplus",
+          "developer": "Auctions",
+          "genre": "Shopping",
+          "release_date": "2025-09-26",
+          "rating_count": 41948,
+          "avg_rating": 4.81,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/govauctions-com-shop-surplus/id6752552771"
+        },
+        {
+          "rank": 100,
+          "name": "Whee - TikTok Chat",
+          "developer": "TikTok Ltd.",
+          "genre": "Social Networking",
+          "release_date": "2026-10-23",
+          "rating_count": 504,
+          "avg_rating": 4.7,
+          "price": 0.0,
+          "url": "https://apps.apple.com/us/app/whee-tiktok-chat/id6484505984"
+        }
+      ]
+    },
+    "cn": {
+      "genre_top10": [
+        [
+          "Utilities",
+          12
+        ],
+        [
+          "Shopping",
+          11
+        ],
+        [
+          "Productivity",
+          11
+        ],
+        [
+          "Finance",
+          10
+        ],
+        [
+          "Lifestyle",
+          9
+        ],
+        [
+          "Entertainment",
+          8
+        ],
+        [
+          "Photo & Video",
+          8
+        ],
+        [
+          "Travel",
+          6
+        ],
+        [
+          "Social Networking",
+          5
+        ],
+        [
+          "Business",
+          5
+        ]
+      ],
+      "year_counts": {
+        "2009": 1,
+        "2010": 13,
+        "2011": 17,
+        "2012": 11,
+        "2013": 8,
+        "2014": 7,
+        "2015": 5,
+        "2016": 5,
+        "2017": 2,
+        "2018": 6,
+        "2019": 7,
+        "2020": 3,
+        "2022": 1,
+        "2023": 4,
+        "2024": 2,
+        "2025": 4,
+        "2026": 4
+      },
+      "new_2026": [
+        {
+          "rank": 9,
+          "name": "WorkBuddy - AI 办公我帮你",
+          "developer": "Tencent Technology (Shanghai) Company Limited",
+          "genre": "Utilities",
+          "release_date": "2026-05-20",
+          "rating_count": 2400,
+          "avg_rating": 3.6,
+          "price": 0.0,
+          "url": "https://apps.apple.com/cn/app/workbuddy-ai-%E5%8A%9E%E5%85%AC%E6%88%91%E5%B8%AE%E4%BD%A0/id6761374913"
+        },
+        {
+          "rank": 18,
+          "name": "抖省省 - 抖音官方团购平台",
+          "developer": "Beijing Douyin Technology Co., Ltd.",
+          "genre": "Shopping",
+          "release_date": "2026-02-10",
+          "rating_count": 11115,
+          "avg_rating": 4.16,
+          "price": 0.0,
+          "url": "https://apps.apple.com/cn/app/%E6%8A%96%E7%9C%81%E7%9C%81-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9%E5%9B%A2%E8%B4%AD%E5%B9%B3%E5%8F%B0/id6756863766"
+        },
+        {
+          "rank": 51,
+          "name": "夸克网盘-Live图无损，极速无广",
+          "developer": "广州市动悦信息技术有限公司",
+          "genre": "Productivity",
+          "release_date": "2026-02-05",
+          "rating_count": 4651,
+          "avg_rating": 4.32,
+          "price": 0.0,
+          "url": "https://apps.apple.com/cn/app/%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98-live%E5%9B%BE%E6%97%A0%E6%8D%9F-%E6%9E%81%E9%80%9F%E6%97%A0%E5%B9%BF/id6755949705"
+        },
+        {
+          "rank": 62,
+          "name": "CLIFF: AI Drama",
+          "developer": "Netty Co., Ltd.",
+          "genre": "Entertainment",
+          "release_date": "2026-10-21",
+          "rating_count": 72,
+          "avg_rating": 3.58,
+          "price": 0.0,
+          "url": "https://apps.apple.com/cn/app/cliff-ai-drama/id6810959713"
+        }
+      ],
+      "new_2025_2026": [
+        {
+          "rank": 3,
+          "name": "红果漫剧 - 热门精彩漫剧",
+          "developer": "Hainan Yuyue Technology Co., Ltd.",
+          "genre": "Entertainment",
+          "release_date": "2025-12-08",
+          "rating_count": 37670,
+          "avg_rating": 4.48,
+          "price": 0.0,
+          "url": "https://apps.apple.com/cn/app/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7-%E7%83%AD%E9%97%A8%E7%B2%BE%E5%BD%A9%E6%BC%AB%E5%89%A7/id6745890963"
+        },
+        {
+          "rank": 9,
+          "name": "WorkBuddy - AI 办公我帮你",
+          "developer": "Tencent Technology (Shanghai) Company Limited",
+          "genre": "Utilities",
+          "release_date": "2026-05-20",
+          "rating_count": 2400,
+          "avg_rating": 3.6,
+          "price": 0.0,
+          "url": "https://apps.apple.com/cn/app/workbuddy-ai-%E5%8A%9E%E5%85%AC%E6%88%91%E5%B8%AE%E4%BD%A0/id6761374913"
+        },
+        {
+          "rank": 18,
+          "name": "抖省省 - 抖音官方团购平台",
+          "developer": "Beijing Douyin Technology Co., Ltd.",
+          "genre": "Shopping",
+          "release_date": "2026-02-10",
+          "rating_count": 11115,
+          "avg_rating": 4.16,
+          "price": 0.0,
+          "url": "https://apps.apple.com/cn/app/%E6%8A%96%E7%9C%81%E7%9C%81-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9%E5%9B%A2%E8%B4%AD%E5%B9%B3%E5%8F%B0/id6756863766"
+        },
+        {
+          "rank": 51,
+          "name": "夸克网盘-Live图无损，极速无广",
+          "developer": "广州市动悦信息技术有限公司",
+          "genre": "Productivity",
+          "release_date": "2026-02-05",
+          "rating_count": 4651,
+          "avg_rating": 4.32,
+          "price": 0.0,
+          "url": "https://apps.apple.com/cn/app/%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98-live%E5%9B%BE%E6%97%A0%E6%8D%9F-%E6%9E%81%E9%80%9F%E6%97%A0%E5%B9%BF/id6755949705"
+        },
+        {
+          "rank": 62,
+          "name": "CLIFF: AI Drama",
+          "developer": "Netty Co., Ltd.",
+          "genre": "Entertainment",
+          "release_date": "2026-10-21",
+          "rating_count": 72,
+          "avg_rating": 3.58,
+          "price": 0.0,
+          "url": "https://apps.apple.com/cn/app/cliff-ai-drama/id6810959713"
+        },
+        {
+          "rank": 65,
+          "name": "蚂蚁阿福-蚂蚁旗下AI健康助手",
+          "developer": "Ant Yikang (Guangzhou) Information Technology Co., Ltd.",
+          "genre": "Medical",
+          "release_date": "2025-07-16",
+          "rating_count": 59845,
+          "avg_rating": 4.24,
+          "price": 0.0,
+          "url": "https://apps.apple.com/cn/app/%E8%9A%82%E8%9A%81%E9%98%BF%E7%A6%8F-%E8%9A%82%E8%9A%81%E6%97%97%E4%B8%8Bai%E5%81%A5%E5%BA%B7%E5%8A%A9%E6%89%8B/id6743828427"
+        },
+        {
+          "rank": 69,
+          "name": "DeepSeek - AI 智能助手",
+          "developer": "杭州深度求索人工智能基础技术研究有限公司",
+          "genre": "Productivity",
+          "release_date": "2025-01-10",
+          "rating_count": 102981,
+          "avg_rating": 3.78,
+          "price": 0.0,
+          "url": "https://apps.apple.com/cn/app/deepseek-ai-%E6%99%BA%E8%83%BD%E5%8A%A9%E6%89%8B/id6737597349"
+        },
+        {
+          "rank": 100,
+          "name": "系统电池分析-手机配置查询·电池健康分析",
+          "developer": "Zhangsan Software Co., Ltd., Enshi Prefecture, Hubei Province",
+          "genre": "Utilities",
+          "release_date": "2025-09-18",
+          "rating_count": 18688,
+          "avg_rating": 4.71,
+          "price": 0.0,
+          "url": "https://apps.apple.com/cn/app/%E7%B3%BB%E7%BB%9F%E7%94%B5%E6%B1%A0%E5%88%86%E6%9E%90-%E6%89%8B%E6%9C%BA%E9%85%8D%E7%BD%AE%E6%9F%A5%E8%AF%A2-%E7%94%B5%E6%B1%A0%E5%81%A5%E5%BA%B7%E5%88%86%E6%9E%90/id6752317272"
+        }
+      ]
+    },
+    "xiaomi": {
+      "genre_top10": [
+        [
+          "影音视听",
+          20
+        ],
+        [
+          "实用工具",
+          13
+        ],
+        [
+          "时尚购物",
+          12
+        ],
+        [
+          "聊天社交",
+          9
+        ],
+        [
+          "学习教育",
+          7
+        ],
+        [
+          "摄影摄像",
+          7
+        ],
+        [
+          "图书阅读",
+          6
+        ],
+        [
+          "居家生活",
+          6
+        ],
+        [
+          "效率办公",
+          5
+        ],
+        [
+          "新闻资讯",
+          3
+        ]
+      ],
+      "ai_labelled": [
+        {
+          "rank": 2,
+          "name": "夸克-AI旗舰应用",
+          "genre": "实用工具",
+          "package": "com.quark.browser"
+        },
+        {
+          "rank": 4,
+          "name": "钉钉-AI时代的工作方式",
+          "genre": "效率办公",
+          "package": "com.alibaba.android.rimet"
+        },
+        {
+          "rank": 7,
+          "name": "快对AI-学习助手",
+          "genre": "实用工具",
+          "package": "com.kuaiduizuoye.scan"
+        },
+        {
+          "rank": 25,
+          "name": "百度-AI智能搜索",
+          "genre": "新闻资讯",
+          "package": "com.baidu.searchbox"
+        },
+        {
+          "rank": 54,
+          "name": "快影-快手AI视频剪辑创作工具",
+          "genre": "摄影摄像",
+          "package": "com.kwai.videoeditor"
+        },
+        {
+          "rank": 76,
+          "name": "Keep- AI 运动教练",
+          "genre": "体育运动",
+          "package": "com.gotokeep.keep"
+        }
+      ]
+    }
+  }
+}

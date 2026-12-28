@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>2026年12月移动应用市场调查</title>
+<style>
+@page { size: A4; margin: 17mm 16mm 16mm 16mm; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: "PingFang SC", "Songti SC", "STHeiti", "Hiragino Sans GB", sans-serif;
+  font-size: 10.4pt; line-height: 1.78; color: #1f2937;
+  -webkit-font-smoothing: antialiased; text-align: left;
+}
+.cover {
+  position: relative; height: 258mm; page-break-after: always; overflow: hidden;
+  padding: 16mm 6mm 0 6mm;
+}
+.cover:before {
+  content: ""; position: absolute; left: 0; top: 0; width: 100%; height: 8mm;
+  background: #1f3a5f;
+}
+.cover:after {
+  content: "2026.12"; position: absolute; right: -5mm; bottom: 28mm;
+  font-size: 150pt; font-weight: 700; color: #eef2f8; letter-spacing: -4px; z-index: 0;
+}
+.cover-top { position: relative; z-index: 1; font-size: 9pt; letter-spacing: 2.4px; color: #2f6bff; font-weight: 600; margin-top: 8mm; }
+.cover h1 { position: relative; z-index: 1; font-size: 33pt; line-height: 1.25; margin: 16mm 0 7mm 0; letter-spacing: 0.5px; color: #111827; }
+.cover-sub { position: relative; z-index: 1; font-size: 14pt; color: #374151; margin-bottom: 10mm; }
+.cover-meta { position: relative; z-index: 1; font-size: 9.8pt; color: #6b7280; line-height: 1.75; border-left: 3px solid #f26b38; padding-left: 5mm; }
+.cover-stats { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin-top: 22mm; width: 150mm; }
+.cover-stats .stat { border-top: 1.5px solid #1f3a5f; padding-top: 3mm; }
+.cover-stats .num { font-size: 24pt; font-weight: 700; color: #1f3a5f; line-height: 1.2; }
+.cover-stats .lab { font-size: 9pt; color: #6b7280; line-height: 1.5; margin-top: 1.5mm; }
+.cover-foot { position: absolute; left: 6mm; right: 6mm; bottom: 4mm; z-index: 1; border-top: 1px solid #e5e7eb; padding-top: 3mm; font-size: 8.5pt; color: #9ca3af; display: flex; justify-content: space-between; }
+.toc-page { page-break-after: always; padding: 6mm 4mm; }
+.toc-kicker { font-size: 8.5pt; letter-spacing: 2px; color: #2f6bff; font-weight: 600; }
+.toc-page h1 { font-size: 26pt; margin: 2mm 0 8mm 0; color: #111827; }
+.toc-page ul { columns: 2; column-gap: 12mm; padding-left: 5mm; margin: 0; list-style: none; }
+.toc-page li { margin: 0 0 4.5mm 0; break-inside: avoid; font-size: 10.5pt; }
+.toc-page a { color: #374151; text-decoration: none; }
+.toc-page a:hover { color: #2f6bff; }
+h2 {
+  font-size: 16pt; color: #111827; margin: 11mm 0 4mm 0; padding: 3.5mm 0 0 0;
+  border-top: 1.2px solid #e5e7eb; page-break-after: avoid; letter-spacing: 0.2px;
+}
+h3 { font-size: 12pt; color: #1f3a5f; margin: 7mm 0 2.5mm 0; page-break-after: avoid; }
+p { margin: 0 0 3.4mm 0; text-align: justify; overflow-wrap: anywhere; }
+strong { font-weight: 600; color: #111827; }
+hr { border: none; border-top: 1px dashed #d1d5db; margin: 7mm 0; }
+blockquote { margin: 4mm 0; padding: 3.5mm 5mm; background: #f6f8fc; border-left: 4px solid #2f6bff; color: #374151; page-break-inside: avoid; }
+blockquote p { margin: 0 0 1.8mm 0; font-size: 9.8pt; }
+blockquote p:last-child { margin-bottom: 0; }
+ul, ol { margin: 0 0 4mm 0; padding-left: 6.5mm; }
+li { margin-bottom: 2mm; overflow-wrap: anywhere; }
+li > br { }
+table { width: 100%; border-collapse: collapse; margin: 4.5mm 0; font-size: 8.9pt; line-height: 1.55; page-break-inside: auto; }
+table.keep { page-break-inside: avoid; }
+table.dates td:nth-child(5) { white-space: nowrap; }
+tr { page-break-inside: avoid; }
+th, td { border: 1px solid #d9dee8; padding: 2mm 2.4mm; vertical-align: top; }
+th { background: #1f3a5f; color: #fff; font-weight: 600; text-align: left; white-space: nowrap; }
+tbody tr:nth-child(even) { background: #f7f9fc; }
+figure { margin: 5mm 0 5.5mm 0; page-break-inside: avoid; text-align: center; }
+figure img { width: 100%; max-width: 170mm; border: 1px solid #e5e7eb; }
+figcaption { font-size: 8.5pt; color: #6b7280; margin-top: 2mm; }
+a { color: #2f6bff; text-decoration: none; }
+code { font-family: "SF Mono", Menlo, monospace; font-size: 9pt; background: #f0f2f5; padding: 0.2mm 1mm; border-radius: 2px; }
+</style></head>
+<body>
+
+<section class="cover">
+  <div class="cover-top">MARKET RESEARCH · DEC 2026</div>
+  <h1>2026年12月27日应用市场调查</h1>
+  <div class="cover-sub">跨圣诞更新 · 对比 2026年12月18日基线</div>
+  <div class="cover-meta">Android（Google Play 与国内安卓商店）· iOS App Store · Top100 新 App<br>数据截止：2026年12月27日 11:10（Asia/Shanghai）｜补跑 2026-12-26 22:27 定时任务</div>
+  <div class="cover-stats">
+    <div class="stat"><div class="num">37</div><div class="lab">美区 Top100 本期新进入</div></div>
+    <div class="stat"><div class="num">12</div><div class="lab">中国区 Top100 本期新进入（剔除改名）</div></div>
+    <div class="stat"><div class="num">7</div><div class="lab">美区 2026 新 App（上期 14）</div></div>
+    <div class="stat"><div class="num">5</div><div class="lab">中国区 2026 新 App（上期 8）</div></div>
+  </div>
+  <div class="cover-foot"><span>2026年12月27日应用市场调查</span><span>附表：app_market_data_2026-12-27.xlsx</span><span>数据截止 2026-12-27 · Asia/Shanghai</span></div>
+</section>
+
+<section class="toc-page"><div class="toc-kicker">CONTENTS</div><h1>目录</h1><ul><li><a href="#sec-1">一、本期速览</a></li><li><a href="#sec-2">二、Android 更新</a></li><li><a href="#sec-3">三、App Store 美区</a></li><li><a href="#sec-4">四、App Store 中国区</a></li><li><a href="#sec-5">五、Top100 里的新 App</a></li><li><a href="#sec-6">六、变化解读与下一周期</a></li><li><a href="#sec-7">附录：数据来源</a></li></ul></section>
+<main>
+<h2 id="sec-1">一、本期速览</h2>
+<p>本期是 12 月 18 日之后的跨圣诞更新，原定 12 月 26 日 22:27 的定时任务于 12 月 27 日上午补跑。美区 App Store 出现了非常明显的“圣诞后设备配套 App”上行：Top100 中 27 款是设备配套/礼品激活类应用，4 款进入 Top10；其中 24 款为本期新进入。与此同时，2026 年新上线 App 从 14 款降至 7 款，不是因为新品消失，而是老设备配套 App 集中进入，挤占了榜单。</p>
+<p>美区免费榜 Top10 为：Frenzy、Muse、Netflix Game Controller、Trump Accounts、TikTok Pro Events、Aura Frames、ChatGPT、tonies、Frameo、Meta AI；畅销榜 Top10 为：ChatGPT、YouTube、TikTok、Roblox、Skylight App、Paramount+、Peacock、Snapchat、Duolingo、Instagram[1]。与 12 月 18 日相比，免费榜 Top10 换掉 5 款：Netflix Game Controller、Aura Frames、tonies、Frameo、Meta AI 进入，Claude、Vinted、Shop、PineDrama、Google Gemini 退出。</p>
+<p>中国区免费榜 Top10 为：抖音商城、红果漫剧、红果短剧、国家网络身份认证、豆包、汽水音乐、千问、多闪、剪映、中国移动；畅销榜 Top10 为：抖音、微信、剪映、王者荣耀、腾讯视频、支付宝、QQ音乐、燕云十六声、爱奇艺、网易云音乐[1]。字节系占免费榜 Top10 的 7 款，AI 助手占 2 款（豆包、千问），政务/民生应用占 1 款（国家网络身份认证）。WorkBuddy 从第 7 降至第 11，电子税务局从第 8 降至第 23。</p>
+<p>Top100 中 2026 年上线 App 的数量：美区 7 款（上期 14）、中国区 5 款（上期 8）；2025—2026 年上线合计分别为 13 款和 10 款。美区本期新进入 Top100 的 App 有 37 款、中国区 12 款（剔除支付宝、淘宝、腾讯视频、个人税费的标题变化）；其中 2026 年新上线的均为 0 款[1]。美区 2026 年新 App 退出 7 款、中国区退出 3 款。</p>
+<p>Android 端保持稳定：小米应用商店 Top100 与上期一致，仅“作业帮”标题变化；Google Play 没有公开的实时 Top100 更新，Best of Play 2026 与 AndroidRank 累计评分 Top20 均未变化[2][3][4]。</p>
+<blockquote><p>口径说明：本报告的 Top100 为 App Store 免费应用榜（不含游戏）。为了不混淆“新上线”和“新进入榜单”，下文分别使用“2026 年新上线 App”和“本期新进入 Top100 App”。设备配套类为人工分类，指需要与硬件/礼品设备配合使用的 App，完整 27 款清单见数据附表。</p></blockquote>
+<h2 id="sec-2">二、Android 更新</h2>
+<h3>2.1 Google Play：年度榜未更新，实时榜仍不可得</h3>
+<p>Google Play 没有公开的实时免费榜/畅销榜 API，本期仍以 2026 年度 Best of Play、Sensor Tower 季度/月度报告和 AndroidRank 累计评分为主。上期报告中的年度结论没有变化：美区年度最佳应用为 AI 笔记工具 Notability，年度最佳游戏为《明日方舟：终末地》；大中华区有 11 个团队、11 款作品获得 13 项年度奖；大中华区开发者过去一年在 Google Play 发布约 4 万款新应用与游戏[3][5][6][8]。</p>
+<p>AndroidRank 的累计评分数 Top20 在本期没有变化。WhatsApp、Facebook、YouTube、Instagram 仍居前四，Free Fire 是排名最高的游戏；ChatGPT 第 9、Google Gemini 第 13[4]。累计评分数反映的是装机基础，不是周内下载热度，因此它对圣诞后的短期榜单变化几乎不敏感。</p>
+<p>因此，Google Play 侧无法验证美区 iOS 出现的“设备配套 App”潮；本期也没有新的 Google Play 官方年度/季度数据。下一阶段值得关注的是 Google Play 新一年度的编辑推荐、元旦档期排名，以及短剧、AI 工具在 Google Play 上的新排名。</p>
+<h3>2.2 国内安卓：小米 Top100 未变</h3>
+<p>小米应用商店本期 Top10 仍为：王者荣耀、夸克-AI旗舰应用、抖音、钉钉-AI时代的工作方式、作业帮、QQ、快对AI-学习助手、UC浏览器、快手、拼多多[2]。Top100 没有进出，只有“作业帮”的标题从“原题精讲”变为“找原书原题就用作业帮”；排名整体几乎不动。</p>
+<p>这意味着国内安卓渠道在 9 天窗口内仍然高度稳定。影音、工具、购物、社交、教育等长期赛道继续占据主榜；AI 仍主要体现为夸克、钉钉、快对AI、百度-AI智能搜索、快影、Keep 等存量产品的“AI 功能升级”，而不是独立新 App 的集体上榜。此前关注的 WorkBuddy、抖省省、红果漫剧仍未进入小米 Top100。</p>
+<p>华为 AppGallery 本期没有新的日榜；2026 年度 AppGallery Awards 仍是最近一次官方推荐，WorkBuddy、元星空、千问办公等仍在年榜中[7]。WorkBuddy 在 iOS 中国区免费榜第 11，但在小米 Top100 中不可见，渠道差异依然明显[1][2]。</p>
+<h3>2.3 Android 端判断</h3>
+<p>与 iOS 美区 37 进 37 出的剧烈换血相比，Android 国内渠道的稳定性非常突出：小米 Top100 没有进出，Google Play 的累计评分 Top20 没有变化，华为则处在年度榜周期。这种差异并不说明 Android 没有季节性变化，而是说明：</p>
+<ul>
+<li>国内安卓分发以厂商商店、预装和长期推荐位为主，榜单对新品的敏感度低于 iOS 美区；</li>
+<li>Google Play 缺少公开实时 Top100，无法观察类似“圣诞后设备配套 App”这样的短期现象；</li>
+<li>面向 Android 的新品发行，更依赖应用商店的编辑推荐、预装、买量和跨端适配，而不是单日榜单的自然起量。</li>
+</ul>
+<h2 id="sec-3">三、App Store 美区</h2>
+<h3>3.1 榜单：5 款换血，设备配套类进入 Top10</h3>
+<p>12 月 27 日美区免费榜 Top10 与畅销榜 Top10 如下[1]：</p>
+<table class="keep"><thead><tr><th>排名</th><th>实时免费榜</th><th>实时畅销榜</th></tr></thead><tbody>
+<tr><td>1</td><td>Frenzy</td><td>ChatGPT</td></tr>
+<tr><td>2</td><td>Muse</td><td>YouTube</td></tr>
+<tr><td>3</td><td>Netflix Game Controller</td><td>TikTok</td></tr>
+<tr><td>4</td><td>Trump Accounts</td><td>Roblox</td></tr>
+<tr><td>5</td><td>TikTok Pro Events</td><td>Skylight App</td></tr>
+<tr><td>6</td><td>Aura Frames</td><td>Paramount+</td></tr>
+<tr><td>7</td><td>ChatGPT</td><td>Peacock TV</td></tr>
+<tr><td>8</td><td>tonies</td><td>Snapchat</td></tr>
+<tr><td>9</td><td>Frameo</td><td>Duolingo</td></tr>
+<tr><td>10</td><td>Meta AI</td><td>Instagram</td></tr>
+</tbody></table>
+<p>与 12 月 18 日相比，免费榜 Top10 进入的是 Netflix Game Controller、Aura Frames、tonies、Frameo、Meta AI；退出的是 Claude、Vinted、Shop、PineDrama、Google Gemini。畅销榜 Top10 进入的是 Roblox、Skylight App、Duolingo；退出的是 Claude、MONOPOLY GO!、Royal Match。Claude 在免费榜降到第 19、畅销榜降到第 12；MONOPOLY GO! 降到第 11，Royal Match 降到第 16[1]。</p>
+<h3>3.2 圣诞后的设备配套潮</h3>
+<p>本期最值得注意的结构变化是设备配套类 App 的集体上行。按人工分类，美区 Top100 中有 27 款设备配套/礼品激活类应用，占 Top100 的 27%；其中 4 款进入 Top10，24 款为本期新进入[1]。</p>
+<table><thead><tr><th>排名</th><th>代表应用</th><th>配套设备/场景</th></tr></thead><tbody>
+<tr><td>3</td><td>Netflix Game Controller</td><td>游戏控制器/电视游戏</td></tr>
+<tr><td>6</td><td>Aura Frames</td><td>智能相框</td></tr>
+<tr><td>8</td><td>tonies</td><td>儿童音频播放器</td></tr>
+<tr><td>9</td><td>Frameo</td><td>智能相框</td></tr>
+<tr><td>11</td><td>Skylight App</td><td>智能日历/相框</td></tr>
+<tr><td>13</td><td>Oura</td><td>智能戒指</td></tr>
+<tr><td>15</td><td>Bambu Handy</td><td>3D 打印机</td></tr>
+<tr><td>17</td><td>Amazon Alexa</td><td>智能音箱/语音助手</td></tr>
+<tr><td>21</td><td>VIZIO Remote</td><td>电视遥控</td></tr>
+<tr><td>24</td><td>Bose</td><td>耳机/音箱</td></tr>
+<tr><td>33</td><td>Garmin Connect</td><td>手表/运动设备</td></tr>
+<tr><td>41</td><td>PlayStation App</td><td>游戏主机</td></tr>
+<tr><td>59</td><td>Govee Home</td><td>智能灯带/家居</td></tr>
+<tr><td>60</td><td>Yoto</td><td>儿童音频播放器</td></tr>
+<tr><td>88</td><td>Connect IQ Store</td><td>Garmin 手表应用</td></tr>
+<tr><td>95</td><td>Nintendo Switch Parental Controls</td><td>游戏主机家长控制</td></tr>
+</tbody></table>
+<p>完整的 27 款清单见数据附表 US_Device_Companions 工作表；除上述代表外，还包括 Amazon Alexa、Sony Sound Connect、LEGO Builder、Ring、SmartThings、Hatch Sleep、Fahlo、JBL Headphones、Tin Can、Link to Windows 等。</p>
+<p>这 27 款设备配套类 App 的首次上线时间全部早于 2026 年，最近的是 Tin Can（2025 年 5 月）；因此它们不是“2026 年新 App”，而是老产品在圣诞后因为礼物开箱、设备配网和账号激活集中回到榜单。本期美区 Top100 的 37 款新进入 App 中，24 款属于设备配套类，另外 13 款是 HBO Max、NetShort、DramaBox、ReelShort、Amazon Kindle、Starbucks、Amazon Photos、Ulta Beauty、Google Photos、Costco、DramaWave、YouTube Music 和 Messenger[1]。</p>
+<h3>3.3 2026 新 App：7 款，全部来自上期留存</h3>
+<p>美区 Top100 中 2026 年上线的 App 从 14 款降至 7 款：Muse（第 2）、Trump Accounts（第 4）、TikTok Pro Events（第 5）、BlinkDrama（第 20）、Playout（第 50）、FreeDrama（第 56）、Untraced（第 76）。本期退出的 2026 年 App 有 7 款：Claude Duet、DFAS myPay、VibeShort、Whee、Exo VPN、Health100、Grok Bot；本期没有 2026 年新 App 进入 Top100[1]。</p>
+<p>这是一个“被挤占”而非“被替代”的下降：2026 年新 App 的绝对数量在 Top100 中减少 7 款，但本期 Top100 新增的 37 款里没有一款是 2026 年新上线。设备配套类老 App 的集中上行，暂时占掉了新 App 的位置。美区 2025—2026 年上线 App 合计从 21 款降至 13 款，也反映了同样的结构变化。</p>
+<h2 id="sec-4">四、App Store 中国区</h2>
+<h3>4.1 榜单：剪映、中国移动进入 Top10</h3>
+<p>12 月 27 日中国区免费榜 Top10 与畅销榜 Top10 如下[1]：</p>
+<table class="keep"><thead><tr><th>排名</th><th>实时免费榜</th><th>实时畅销榜</th></tr></thead><tbody>
+<tr><td>1</td><td>抖音商城</td><td>抖音</td></tr>
+<tr><td>2</td><td>红果漫剧</td><td>微信</td></tr>
+<tr><td>3</td><td>红果短剧</td><td>剪映</td></tr>
+<tr><td>4</td><td>国家网络身份认证</td><td>王者荣耀</td></tr>
+<tr><td>5</td><td>豆包</td><td>腾讯视频</td></tr>
+<tr><td>6</td><td>汽水音乐</td><td>支付宝</td></tr>
+<tr><td>7</td><td>千问</td><td>QQ音乐</td></tr>
+<tr><td>8</td><td>多闪</td><td>燕云十六声</td></tr>
+<tr><td>9</td><td>剪映</td><td>爱奇艺</td></tr>
+<tr><td>10</td><td>中国移动</td><td>网易云音乐</td></tr>
+</tbody></table>
+<p>免费榜 Top10 中，剪映从第 11 进入第 9，中国移动进入第 10；WorkBuddy 从第 7 降至第 11，电子税务局从第 8 降至第 23。字节系占 7 款（抖音商城、红果漫剧、红果短剧、豆包、汽水音乐、多闪、剪映），AI 助手占 2 款（豆包、千问），政务/民生应用占 1 款（国家网络身份认证）。中国区免费榜 Top10 中没有 2026 年新上线的 App；WorkBuddy 是 2026 年新 App 中排名最高的，位列第 11[1]。</p>
+<p>畅销榜中，燕云十六声进入第 8，原神从第 2 降至第 27，金铲铲之战第 65；腾讯视频、支付宝仍在前十，但标题分别变为“腾讯视频-《喜人奇妙夜3》独播”和“支付宝-你的生活伙伴”[1]。这说明中国区畅销榜的“游戏换位”仍在继续，长视频/音乐/工具类则相对稳定。</p>
+<h3>4.2 2026 新 App：5 款，3 款退出、0 款进入</h3>
+<p>中国区 Top100 中 2026 年上线的 App 从 8 款降至 5 款：WorkBuddy（第 11）、抖省省（第 12）、椰子相机（第 27）、CLIFF: AI Drama（第 41）、夸克网盘（第 54）。本期退出的 2026 年 App 有 3 款：人人抢先剧场、Miko、Chat中文版；本期没有 2026 年新 App 进入 Top100[1]。中国区 2025—2026 年上线 App 合计从 12 款降至 10 款。</p>
+<p>中国区本期新进入 Top100 的 App 有 16 款，其中支付宝、淘宝、腾讯视频、个人所得税/个人税费属于同一 App 的标题变化，剔除后为 12 款[1]。这 12 款是：腾讯手游加速器（第 47）、灵光（第 53）、优酷视频（第 68）、淘宝闪购（第 73）、倒数日（第 78）、酷狗音乐（第 83）、芒果TV（第 87）、美颜相机（第 90）、悟空浏览器（第 93）、大麦（第 94）、百度地图（第 96）、王者营地（第 99）[1]。这些新进入者中，灵光于 2025 年 11 月上线，其余多为老应用回归；它们不是 2026 年新上线 App。</p>
+<h2 id="sec-5">五、Top100 里的新 App</h2>
+<h3>5.1 总量：2026 年新 App 明显减少</h3>
+<p>本期与 12 月 18 日相比：</p>
+<table class="keep"><thead><tr><th>指标</th><th>12 月 18 日</th><th>12 月 27 日</th><th>变化</th></tr></thead><tbody>
+<tr><td>美区 Top100 中 2026 年上线 App</td><td>14</td><td>7</td><td>-7</td></tr>
+<tr><td>中国区 Top100 中 2026 年上线 App</td><td>8</td><td>5</td><td>-3</td></tr>
+<tr><td>美区 Top100 中 2025—2026 年上线 App</td><td>21</td><td>13</td><td>-8</td></tr>
+<tr><td>中国区 Top100 中 2025—2026 年上线 App</td><td>12</td><td>10</td><td>-2</td></tr>
+<tr><td>美区 Top100 本期新进入 App</td><td>—</td><td>37</td><td>—</td></tr>
+<tr><td>中国区 Top100 本期新进入 App</td><td>—</td><td>12（剔除改名）</td><td>—</td></tr>
+<tr><td>美区 Top100 设备配套类 App</td><td>—</td><td>27</td><td>—</td></tr>
+</tbody></table>
+<figure><img src="charts/cohort_compare.png" alt="图 1 Top100 中 2026 年上线 App 数量"><figcaption>图 1 Top100 中 2026 年上线 App 数量</figcaption></figure>
+<p>美区 2026 年新 App 的 7 款全部来自上期留存；本期 7 款退出、0 款进入。中国区 2026 年新 App 的 5 款也全部来自上期留存；本期 3 款退出、0 款进入[1]。也就是说，<strong>本期 2026 年新 App 的数量下降，并不是因为新 App 被 2026 年的新品替换，而是老设备配套应用和其他老应用在圣诞后集中上行。</strong> 这一变化是否持续，需要看 1 月 2 日下一期榜单。</p>
+<h3>5.2 美区 2026 新 App</h3>
+<table class="keep dates"><thead><tr><th>排名</th><th>App</th><th>开发者</th><th>上线日期</th><th>评分数</th></tr></thead><tbody>
+<tr><td>2</td><td>Muse from Meta</td><td>Meta Platforms, Inc.</td><td>2026-09-08</td><td>1,341,658</td></tr>
+<tr><td>4</td><td>Trump Accounts: Official App</td><td>U.S. Department of the Treasury</td><td>2026-05-27</td><td>120,525</td></tr>
+<tr><td>5</td><td>TikTok Pro - Events</td><td>TikTok Ltd.</td><td>2026-06-03</td><td>176,674</td></tr>
+<tr><td>20</td><td>BlinkDrama - HD Short Dramas</td><td>Atlas Ventures Culture &amp; Technology Limited</td><td>2026-05-29</td><td>39,871</td></tr>
+<tr><td>50</td><td>Playout: Get Rewarded</td><td>TesterMAX</td><td>2026-12-11</td><td>11,823</td></tr>
+<tr><td>56</td><td>FreeDrama: Watch Short Stories</td><td>Kuku Technologies Limited</td><td>2026-06-14</td><td>66,011</td></tr>
+<tr><td>76</td><td>Untraced: Find the Suspect</td><td>XUAN TUNG NGO</td><td>2026-10-22</td><td>10,977</td></tr>
+</tbody></table>
+<h3>5.3 中国区 2026 新 App</h3>
+<table class="keep dates"><thead><tr><th>排名</th><th>App</th><th>开发者</th><th>上线日期</th><th>评分数</th></tr></thead><tbody>
+<tr><td>11</td><td>WorkBuddy</td><td>Tencent Technology (Shanghai) Company Limited</td><td>2026-05-20</td><td>2,858</td></tr>
+<tr><td>12</td><td>抖省省</td><td>Beijing Douyin Technology Co., Ltd.</td><td>2026-02-10</td><td>11,220</td></tr>
+<tr><td>27</td><td>椰子相机</td><td>照熠信息科技（上海）有限公司</td><td>2026-05-29</td><td>9,313</td></tr>
+<tr><td>41</td><td>CLIFF: AI Drama</td><td>Netty Co., Ltd.</td><td>2026-10-21</td><td>162</td></tr>
+<tr><td>54</td><td>夸克网盘</td><td>广州市动悦信息技术有限公司</td><td>2026-02-05</td><td>4,846</td></tr>
+</tbody></table>
+<h3>5.4 本期判断</h3>
+<p><strong>第一，设备配套类是本期榜单最大的变量。</strong> 美区 Top100 中 27 款设备配套类 App、24 款新进入、4 款进入 Top10；Skylight App 还进入畅销榜第 5。设备配套类全部是 2026 年以前上线的产品，说明这是一次节令性的“开箱激活”，不是 2026 年新品竞争的结果。</p>
+<p><strong>第二，2026 新 App 被暂时挤出，而不是被淘汰。</strong> 美区 2026 新 App 从 14 款降到 7 款，中国区从 8 款降到 5 款；但本期新进入 Top100 的 37 款美区 App 中，没有一款是 2026 年新上线，中国区也没有。2026 年新 App 的退出，是榜单被节令性老应用挤占的结果。下一期需要观察 2026 年新 App 是否能在元旦后回补。</p>
+<p><strong>第三，平台衍生和 AI 产品仍是 2026 新 App 的主体。</strong> 美区 7 款 2026 新 App 中既有 Muse、TikTok Pro、Trump Accounts、BlinkDrama、FreeDrama 等平台/内容产品，也有 Playout、Untraced 等小团队产品；中国区 5 款中 WorkBuddy、抖省省、夸克网盘、CLIFF 都带有平台或 AI 属性。独立开发者的空间仍在，但更多体现为细分工具和内容产品，而不是通用大入口。</p>
+<p><strong>第四，安卓稳定、iOS 美区波动，是两个不同的分发生态。</strong> 小米 Top100 一期没有进出，Google Play 的累计评分 Top20 也没有变化；而 iOS 美区 Top100 出现了 37 进 37 出。对发行团队来说，Android 国内的打法是渠道运营和长期推荐，iOS 美区的打法是节点、买量和榜单事件，不能用同一套节奏。</p>
+<h2 id="sec-6">六、变化解读与下一周期</h2>
+<h3>6.1 圣诞后设备激活是本期主线</h3>
+<p>从时点看，12 月 27 日是圣诞节后的第一个周末；数码相框、儿童音频、智能戒指、3D 打印机、智能家居、游戏主机等设备配套 App 集中上行，和“礼物开箱—设备配网—账号激活”的节令行为吻合。Top10 中 4 款、Top100 中 27 款都是设备配套类，且全部是 2026 年以前上线的产品[1]。</p>
+<p>这类上行通常会在设备激活完成后回落，或者回落到正常水平。真正需要观察的是：这些设备 App 在 1 月 2 日是否还留在 Top100；如果回落，2026 年新 App 的席位是否恢复。</p>
+<h3>6.2 中国区：字节系继续集中，2026 新 App 退到十名之外</h3>
+<p>中国区 Top10 中字节系占 7 款，AI 助手占 2 款，政务应用占 1 款；2026 年新 App 中排名最高的是 WorkBuddy 第 11。剪映回到第 9、中国移动进入第 10，说明年末内容/通信类应用仍有强势曝光。畅销榜上，燕云十六声第 8、原神第 27，游戏榜单在版本和活动驱动下继续换位[1]。</p>
+<p>中国区 2026 年新 App 从 8 款降至 5 款，3 款退出、0 款进入。与美区类似，这也是节令性老应用和游戏活动挤占榜单的结果。中国区 Top100 中 2026 年新 App 的份额已经降到 5%。</p>
+<h3>6.3 Android：稳定但缺少实时观测</h3>
+<p>Android 端本期没有新的 2026 年头部 App。小米 Top100 稳定，Google Play 年度榜和 AndroidRank 累计榜没有变化；Google Play 的实时 Top100 仍不可得。因此，Android 端既看不到美区那种“设备配套 App”潮，也无法判断它是否在 Google Play 上发生。</p>
+<p>从长期看，Android 的增量更可能在 AI 工具、短剧、跨端游戏和新兴市场；从短期看，Google Play 的公开信号仍以年度榜和季度报告为主，日报能覆盖的只有 AndroidRank 累计评分和小米 Top100。</p>
+<h3>6.4 下一周期关注</h3>
+<ol>
+<li><strong>1 月 2 日（下一期）</strong>：看设备配套类 App 是否回落、2026 年新 App 是否回补；Top100 是否从“节令榜单”回到正常结构。</li>
+<li><strong>中国区</strong>：元旦后春节前的旅行、电商、游戏活动；WorkBuddy、豆包、千问、剪映的位次；2026 年新 App 能否回到 Top10。</li>
+<li><strong>AI 应用</strong>：Muse、Claude Duet、WorkBuddy、Grok Bot 等 2026 新品的留存；AI 助手在 Top100 中的长期份额。</li>
+<li><strong>Android</strong>：小米 Top100 是否出现 2026 年新 App；Google Play 下一年度榜/编辑推荐；华为 AppGallery 的下一期年度推荐。</li>
+<li><strong>口径</strong>：Top100 是时点数据；本次 37 进 37 出说明单周/单月榜单波动很大，日报适合看“变化”，月报适合看“趋势”。</li>
+</ol>
+<h2 id="sec-7">附录：数据来源</h2>
+<ol>
+<li>Apple Marketing Tools RSS（Top Free，美区/中国区）、iTunes RSS（Top Grossing，美区/中国区）、iTunes Lookup API，抓取于 2026-12-27：<br><a href="https://rss.applemarketingtools.com/api/v2/us/apps/top-free/100/apps.json">https://rss.applemarketingtools.com/api/v2/us/apps/top-free/100/apps.json</a><br><a href="https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/100/apps.json">https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/100/apps.json</a><br><a href="https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/json">https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/json</a><br><a href="https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/json">https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/json</a><br><a href="https://itunes.apple.com/lookup">https://itunes.apple.com/lookup</a></li>
+<li>小米应用商店应用排行榜，抓取于 2026-12-27：<br><a href="https://app.mi.com/topList">https://app.mi.com/topList</a></li>
+<li>基线报告：《2026年12月18日应用市场调查》，数据截止 2026-12-18：<br>../2026-12-18/2026年12月18日应用市场调查.pdf</li>
+<li>AndroidRank：Top Google Play Store Apps，抓取于 2026-12-27：<br><a href="https://www.androidrank.org/">https://www.androidrank.org/</a></li>
+<li>ITBear：《谷歌公布 2026 美国区最佳榜单，明日方舟终末地获年度游戏》，2026-11-18：<br><a href="https://www.itbear.com.cn/html/2026-11/1586799.html">https://www.itbear.com.cn/html/2026-11/1586799.html</a></li>
+<li>3DM：《Google Play 公布 2026 年度最佳榜单：大中华区 11 款作品斩获 13 项大奖》，2026-11-18：<br><a href="https://www.3dmgame.com/news/202611/3960486.html">https://www.3dmgame.com/news/202611/3960486.html</a></li>
+<li>站长之家：《华为发布 AppGallery Awards 2026 年度应用与游戏》，2026-12-08：<br><a href="https://www.chinaz.com/2026/1208/1793295.shtml">https://www.chinaz.com/2026/1208/1793295.shtml</a></li>
+<li>科技日报：《Google Play 大中华区过去一年共发布约 4 万款新应用与游戏》，2026-12-09：<br><a href="https://www.stdaily.com/web/gdxw/2026-12/09/content_626897.html">https://www.stdaily.com/web/gdxw/2026-12/09/content_626897.html</a></li>
+</ol>
+</main>
+</body></html>
