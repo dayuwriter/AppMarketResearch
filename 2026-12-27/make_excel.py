@@ -172,12 +172,12 @@ ws=add_sheet('Top100_NewApps',['地区','上线年份','Top100排名','App','开
 ws.conditional_formatting.add(f'H2:H{ws.max_row}',DataBarRule(start_type='min',end_type='max',color='F6BD16',showValue=True))
 
 # Xiaomi
-rows=[[r['rank'],r['name'],r['genre'],r['package'],f"https://app.mi.com/details?id={r['package']}"] for r in data['xiaomi']]
+xiaomi_rows=[[r['rank'],r['name'],r['genre'],r['package'],f"https://app.mi.com/details?id={r['package']}"] for r in data['xiaomi']]
 # US device companion apps
-rows=[[r['rank'],r['name'],r['developer'],r['genre'],r['release_date']] for r in data.get('us_device_companions',[])]
-add_sheet('US_Device_Companions',['排名','App','开发者','主类目','上线日期'],rows,[8,44,34,16,12],tab='F26B38')
+device_rows=[[r['rank'],r['name'],r['developer'],r['genre'],r['release_date']] for r in data.get('us_device_companions',[])]
+add_sheet('US_Device_Companions',['排名','App','开发者','主类目','上线日期'],device_rows,[8,44,34,16,12],tab='F26B38')
 
-add_sheet('Xiaomi_Top100',['排名','App','类目','包名','小米商店链接'],rows,[8,42,16,38,52],tab='27AE60',link_col=5)
+add_sheet('Xiaomi_Top100',['排名','App','类目','包名','小米商店链接'],xiaomi_rows,[8,42,16,38,52],tab='27AE60',link_col=5)
 
 # AndroidRank
 ar=[
